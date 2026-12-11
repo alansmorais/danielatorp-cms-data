@@ -315,7 +315,7 @@
 
     .card-actions {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(5, 1fr);
       border-top: 1px solid var(--border);
       background: #fafafa;
     }
@@ -323,8 +323,8 @@
       border: none;
       border-right: 1px solid var(--border);
       background: transparent;
-      padding: 10px 6px;
-      font-size: 12px;
+      padding: 10px 4px;
+      font-size: 11.5px;
       font-weight: 500;
       cursor: pointer;
       font-family: inherit;
@@ -332,10 +332,53 @@
     }
     .card-actions > :last-child { border-right: none; }
     .card-actions button:hover, .card-actions select:hover { background: #f1f5f9; }
+    .act-quick { color: var(--brand-dark); }
     .act-edit { color: #2563eb; }
     .act-preview { color: #16a34a; }
     .act-copy { color: #7c3aed; }
     .act-del { color: var(--danger); }
+
+    .quick-edit-box {
+      padding: 14px 16px;
+      background: #fff9fa;
+      border-top: 1px solid #fecdd3;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .quick-edit-box label {
+      display: block;
+      font-size: 11px;
+      font-weight: 600;
+      color: #64748b;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 3px;
+    }
+    .quick-edit-box input[type="text"], .quick-edit-box select {
+      width: 100%;
+      padding: 7px 9px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 12.5px;
+      font-family: inherit;
+      background: #fff;
+    }
+    .quick-edit-box input:focus, .quick-edit-box select:focus {
+      outline: none;
+      border-color: var(--brand);
+    }
+    .quick-edit-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .quick-edit-btns {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-top: 4px;
+    }
 
     /* Live Site Feed Preview Split View */
     .split-preview {
@@ -1135,6 +1178,8 @@
     renderSitePreview();
   }
 
+  let quickEditKey = null;
+
   function renderCards() {
     const grid = document.getElementById('card-grid');
     const q = (document.getElementById('searchInput').value || '').toLowerCase().trim();
@@ -1164,11 +1209,54 @@
     grid.innerHTML = '';
 
     filtered.forEach((w) => {
+      const itemKey = `${currentLang}::${w.id || w.slug}`;
+      const isQuickEditing = quickEditKey === itemKey;
       const st = (w.status || 'published').toLowerCase();
       const badgeCls = st === 'published' ? 'b-pub' : (st === 'draft' ? 'b-draft' : 'b-hidden');
       const imgBlock = w.imageUrl
         ? `<img src="${escapeHtml(w.imageUrl)}" class="card-img" alt="${escapeHtml(w.title)}" />`
         : `<div class="card-placeholder"><span>${escapeHtml(w.tag || 'Workshop')}</span><span style="color:var(--muted);font-weight:400;margin-top:4px;">${escapeHtml(w.date || '')}</span></div>`;
+
+      const quickEditHtml = isQuickEditing ? `
+        <div class="quick-edit-box">
+          <div>
+            <label>Workshop Name</label>
+            <input type="text" class="qe-title" value="${escapeHtml(w.title || '')}" />
+          </div>
+          <div class="quick-edit-row">
+            <div>
+              <label>Dates / Days</label>
+              <input type="text" class="qe-date" value="${escapeHtml(w.date || '')}" placeholder="e.g. 20.02.2027" />
+            </div>
+            <div>
+              <label>Price</label>
+              <input type="text" class="qe-price" value="${escapeHtml(w.price || '')}" placeholder="e.g. 2 500 kr" />
+            </div>
+          </div>
+          <div class="quick-edit-row">
+            <div>
+              <label>Location</label>
+              <input type="text" class="qe-location" value="${escapeHtml(w.location || '')}" />
+            </div>
+            <div>
+              <label>Status</label>
+              <select class="qe-status">
+                <option value="published" ${st === 'published' ? 'selected' : ''}>Published</option>
+                <option value="draft" ${st === 'draft' ? 'selected' : ''}>Draft</option>
+                <option value="hidden" ${st === 'hidden' ? 'selected' : ''}>Hidden</option>
+              </select>
+            </div>
+          </div>
+          <label style="display:flex;align-items:center;gap:6px;text-transform:none;font-size:12px;color:var(--text);cursor:pointer;margin:2px 0;">
+            <input type="checkbox" class="qe-dates" ${w.showInDates !== false ? 'checked' : ''} />
+            Show in Homepage "Upcoming Dates" box
+          </label>
+          <div class="quick-edit-btns">
+            <button type="button" class="btn qe-cancel" style="padding:6px 12px;font-size:12px;">Cancel</button>
+            <button type="button" class="btn btn-primary qe-save" style="padding:6px 14px;font-size:12px;">Save Quick Edit</button>
+          </div>
+        </div>
+      ` : '';
 
       const card = document.createElement('article');
       card.className = 'card';
@@ -1188,9 +1276,11 @@
             <p class="meta"><strong>💰 Price:</strong> ${escapeHtml(w.price || '-')}</p>
             <div class="slug">/workshops/${escapeHtml(w.slug || '')}</div>
           </div>
+          ${quickEditHtml}
         </div>
         <div class="card-actions">
-          <button type="button" class="act-edit">Edit</button>
+          <button type="button" class="act-quick">${isQuickEditing ? 'Close' : '⚡ Quick'}</button>
+          <button type="button" class="act-edit">Full Edit</button>
           <button type="button" class="act-preview">Preview</button>
           <select class="act-copy" aria-label="Copy to another language">
             <option value="">Copy…</option>
@@ -1200,6 +1290,10 @@
         </div>
       `;
 
+      card.querySelector('.act-quick').addEventListener('click', () => {
+        quickEditKey = isQuickEditing ? null : itemKey;
+        renderCards();
+      });
       card.querySelector('.act-edit').addEventListener('click', () => editWorkshop(w));
       card.querySelector('.act-preview').addEventListener('click', () => {
         selectedPreviewSlug = w.slug;
@@ -1211,6 +1305,38 @@
         if (target) duplicateWorkshop(w, target);
       });
       card.querySelector('.act-del').addEventListener('click', () => deleteWorkshop(w));
+
+      if (isQuickEditing) {
+        card.querySelector('.qe-cancel').addEventListener('click', () => {
+          quickEditKey = null;
+          renderCards();
+        });
+        card.querySelector('.qe-save').addEventListener('click', async (ev) => {
+          const saveBtn = ev.target;
+          const nextTitle = card.querySelector('.qe-title').value.trim();
+          if (!nextTitle) {
+            alert('Workshop name cannot be empty.');
+            return;
+          }
+          saveBtn.disabled = true;
+          saveBtn.textContent = getToken() ? 'Publishing...' : 'Saving...';
+          try {
+            w.title = nextTitle;
+            w.date = card.querySelector('.qe-date').value.trim();
+            w.price = card.querySelector('.qe-price').value.trim();
+            w.location = card.querySelector('.qe-location').value.trim();
+            w.status = card.querySelector('.qe-status').value;
+            w.showInDates = card.querySelector('.qe-dates').checked;
+            w.updatedAt = new Date().toISOString();
+            quickEditKey = null;
+            await commitCmsData(`cms(${currentLang}): quick-edit "${w.title}"`);
+          } catch (err) {
+            showToast('Quick edit failed: ' + err.message, 'err');
+            saveBtn.disabled = false;
+            saveBtn.textContent = 'Save Quick Edit';
+          }
+        });
+      }
 
       grid.appendChild(card);
     });

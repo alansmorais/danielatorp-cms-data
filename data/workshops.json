@@ -1,295 +1,2061 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T09:30:00.000Z",
+  "updatedAt": "2026-12-11T09:39:32.165Z",
   "NO": [
     {
-      "text": "12.–13.06.2027 - TEST: Sommerens Intimitetshelg i Oslo (3 400 NOK)",
-      "url": "/workshops/test-sommer-intimitet-oslo",
-      "slug": "test-sommer-intimitet-oslo",
-      "title": "TEST: Sommerens Intimitetshelg i Oslo",
-      "date": "12.–13.06.2027",
-      "price": "3 400 NOK",
-      "location": "Prindsen Yoga & Terapi, Storgata 36C, Oslo",
-      "imageUrl": "https://alansmorais.github.io/danielatorp-cms-test/images/feminine-essence.jpg"
+      "text": "22.–24.01.2027 · Nivå 2: 29.–31.01.2027 - Lek med meg (Level 1: 6 400 kr | Level 2: 7 250 kr)",
+      "url": "/workshops/Hraj-si-se-mnou",
+      "slug": "Hraj-si-se-mnou",
+      "title": "Lek med meg",
+      "date": "22.–24.01.2027 · Nivå 2: 29.–31.01.2027",
+      "price": "Level 1: 6 400 kr | Level 2: 7 250 kr",
+      "location": "Asker Norge",
+      "imageUrl": "https://danielatorp.no/images/playwme.jpeg"
+    },
+    {
+      "text": "5.–7.02.2027 (IMBOLC) · 30.4.–2.5.2027 (BELTANE) - Kvinneessens og livskraft (Woman Vital Essence (IMBOLC / BELTANE): 4 350 kr | SAMHAIN: 3 650 kr)",
+      "url": "/workshops/zenska-esence-no",
+      "slug": "zenska-esence-no",
+      "title": "Kvinneessens og livskraft",
+      "date": "5.–7.02.2027 (IMBOLC) · 30.4.–2.5.2027 (BELTANE)",
+      "price": "Woman Vital Essence (IMBOLC / BELTANE): 4 350 kr | SAMHAIN: 3 650 kr",
+      "location": "Larvik / Oslo (Norge)",
+      "imageUrl": "https://danielatorp.no/images/1.jpg"
+    },
+    {
+      "text": "26.–28.02.2027 - Kunsten å tilfredsstille – for par (Only for Couples: 8 500 kr (per par))",
+      "url": "/workshops/jen-pro-pary",
+      "slug": "jen-pro-pary",
+      "title": "Kunsten å tilfredsstille – for par",
+      "date": "26.–28.02.2027",
+      "price": "Only for Couples: 8 500 kr (per par)",
+      "location": "Oslo (Norge)",
+      "imageUrl": "https://www.danielatorp.cz/images/6-1024x1024.jpg"
+    },
+    {
+      "text": "21.02.2027 - Kunsten å tilfredsstille en kvinne (How to Please a Woman: 2 500 kr)",
+      "url": "/workshops/umeni-potesit-zenu",
+      "slug": "umeni-potesit-zenu",
+      "title": "Kunsten å tilfredsstille en kvinne",
+      "date": "21.02.2027",
+      "price": "How to Please a Woman: 2 500 kr",
+      "location": "Oslo (Norge)",
+      "imageUrl": "https://www.danielatorp.cz/images/2-1024x1024.jpg"
+    },
+    {
+      "text": "20.02.2027 - Kunsten å tilfredsstille en mann (How to Please a Man: 2 500 kr)",
+      "url": "/workshops/umeni-potesit-muze",
+      "slug": "umeni-potesit-muze",
+      "title": "Kunsten å tilfredsstille en mann",
+      "date": "20.02.2027",
+      "price": "How to Please a Man: 2 500 kr",
+      "location": "Oslo (Norge)",
+      "imageUrl": "https://www.danielatorp.cz/images/9-1024x1024.jpg"
+    },
+    {
+      "text": "21.–22.11.2026 - Traumaworkshops Ané & Daniela (1 190 NOK)",
+      "url": "/workshops/traumaworkshops-ane-daniela",
+      "slug": "traumaworkshops-ane-daniela",
+      "title": "Traumaworkshops Ané & Daniela",
+      "date": "21.–22.11.2026",
+      "price": "1 190 NOK",
+      "location": "Prindsen Yoga & Terapi, Storgata 36C, Oslo, Norge",
+      "imageUrl": "https://danielatorp.no/images/web-1920---workshop.jpg"
     }
   ],
   "CZ": [
     {
-      "text": "19.–20.06.2027 - TEST: Letní víkend intimity a vědomého doteku (4 900 Kč)",
-      "url": "/workshops/test-letni-vikend-intimity-praha",
-      "slug": "test-letni-vikend-intimity-praha",
-      "title": "TEST: Letní víkend intimity a vědomého doteku",
-      "date": "19.–20.06.2027",
-      "price": "4 900 Kč",
-      "location": "Centrum Přítomnost, Praha",
-      "imageUrl": "https://alansmorais.github.io/danielatorp-cms-test/images/feminine-essence.jpg"
+      "text": "10.1.2027 - Umění potěšit ženu (2 900 Kč / osoba)",
+      "url": "/workshops/umeni-potesit-zenu",
+      "slug": "umeni-potesit-zenu",
+      "title": "Umění potěšit ženu",
+      "date": "10.1.2027",
+      "price": "2 900 Kč / osoba",
+      "location": "Praha / Kamenný Újezd",
+      "imageUrl": "https://www.danielatorp.cz/images/2-1024x1024.jpg"
+    },
+    {
+      "text": "9.1.2027 - Umění potěšit muže (2 900 Kč / osoba)",
+      "url": "/workshops/umeni-potesit-muze",
+      "slug": "umeni-potesit-muze",
+      "title": "Umění potěšit muže",
+      "date": "9.1.2027",
+      "price": "2 900 Kč / osoba",
+      "location": "Praha / Kamenný Újezd",
+      "imageUrl": "https://www.danielatorp.cz/images/9-1024x1024.jpg"
+    },
+    {
+      "text": "15.–17.1.2027 - Umění potěšit (pro páry) (2 900 Kč / osoba)",
+      "url": "/workshops/jen-pro-pary",
+      "slug": "jen-pro-pary",
+      "title": "Umění potěšit (pro páry)",
+      "date": "15.–17.1.2027",
+      "price": "2 900 Kč / osoba",
+      "location": "Kamenný Újezd u Nýřan",
+      "imageUrl": "https://www.danielatorp.cz/images/6-1024x1024.jpg"
+    },
+    {
+      "text": "Termíny na dotaz - Tajemství pánevního dna (2 250 Kč)",
+      "url": "/workshops/tajemstvi-panevniho-dna",
+      "slug": "tajemstvi-panevniho-dna",
+      "title": "Tajemství pánevního dna",
+      "date": "Termíny na dotaz",
+      "price": "2 250 Kč",
+      "location": "Praha / Plzeň",
+      "imageUrl": "https://www.danielatorp.cz/images/2-2-1024x1024.jpg"
+    },
+    {
+      "text": "11.4.2027 - Byla jsem těhotná, ale… (990 Kč)",
+      "url": "/workshops/byla-jsem-tehotna-ale",
+      "slug": "byla-jsem-tehotna-ale",
+      "title": "Byla jsem těhotná, ale…",
+      "date": "11.4.2027",
+      "price": "990 Kč",
+      "location": "Klidný ateliér v přírodě",
+      "imageUrl": "https://www.danielatorp.cz/images/4-1-1024x1024.jpg"
+    },
+    {
+      "text": "Průběžně během roku - Porod jako jistota (990 Kč / žena; doprovod +400 Kč)",
+      "url": "/workshops/porod-jako-jistota",
+      "slug": "porod-jako-jistota",
+      "title": "Porod jako jistota",
+      "date": "Průběžně během roku",
+      "price": "990 Kč / žena; doprovod +400 Kč",
+      "location": "Praha / Kamenný Újezd",
+      "imageUrl": "https://www.danielatorp.cz/images/2-1-1024x1024.jpg"
+    },
+    {
+      "text": "10.4.2027 - Matka a dcera (2 250 Kč / dvojice; další členka rodiny +500 Kč)",
+      "url": "/workshops/matka-a-dcera",
+      "slug": "matka-a-dcera",
+      "title": "Matka a dcera",
+      "date": "10.4.2027",
+      "price": "2 250 Kč / dvojice; další členka rodiny +500 Kč",
+      "location": "Kamenný Újezd u Nýřan",
+      "imageUrl": "https://www.danielatorp.cz/images/2.jpg"
+    },
+    {
+      "text": "11.–13.12.2026 - Hraj si se mnou (5 400 Kč)",
+      "url": "/workshops/Hraj-si-se-mnou",
+      "slug": "Hraj-si-se-mnou",
+      "title": "Hraj si se mnou",
+      "date": "11.–13.12.2026",
+      "price": "5 400 Kč",
+      "location": "Kamenný Újezd 38, Nýřany",
+      "imageUrl": "https://www.danielatorp.cz/images/playwme.jpeg"
+    },
+    {
+      "text": "23.–25.4.2027 - Ženská esence a životní síla (2 250 Kč / setkání)",
+      "url": "/workshops/zenska-esence-no",
+      "slug": "zenska-esence-no",
+      "title": "Ženská esence a životní síla",
+      "date": "23.–25.4.2027",
+      "price": "2 250 Kč / setkání",
+      "location": "Kamenný Újezd 38, Nýřany",
+      "imageUrl": "https://www.danielatorp.cz/images/1.jpg"
     }
   ],
   "EN": [
     {
-      "text": "26.–27.06.2027 - TEST: Summer Intimacy & Embodiment Weekend (3 400 NOK)",
-      "url": "/workshops/test-summer-intimacy-retreat-oslo",
-      "slug": "test-summer-intimacy-retreat-oslo",
-      "title": "TEST: Summer Intimacy & Embodiment Weekend",
-      "date": "26.–27.06.2027",
-      "price": "3 400 NOK",
-      "location": "Prindsen Yoga & Terapi, Storgata 36C, Oslo",
-      "imageUrl": "https://alansmorais.github.io/danielatorp-cms-test/images/feminine-essence.jpg"
+      "text": "22.–24.01.2027 · Level 2: 29.–31.01.2027 - Play with Me (Level 1: 6,400 NOK Level 2: 7,250 NOK)",
+      "url": "/workshops/Hraj-si-se-mnou",
+      "slug": "Hraj-si-se-mnou",
+      "title": "Play with Me",
+      "date": "22.–24.01.2027 · Level 2: 29.–31.01.2027",
+      "price": "Level 1: 6,400 NOK Level 2: 7,250 NOK",
+      "location": "Nature Retreat Center, Viken",
+      "imageUrl": "https://danielatorp.com/images/playwme.jpeg"
+    },
+    {
+      "text": "26.–28.02.2027 - The Art of Pleasing (For Couples) (5 400 NOK)",
+      "url": "/workshops/jen-pro-pary",
+      "slug": "jen-pro-pary",
+      "title": "The Art of Pleasing (For Couples)",
+      "date": "26.–28.02.2027",
+      "price": "5 400 NOK",
+      "location": "Presence Center, Oslo",
+      "imageUrl": "https://danielatorp.com/images/6-1024x1024.jpg"
+    },
+    {
+      "text": "13.03.2027 - Trauma Workshops Ané & Daniela (1 190 NOK)",
+      "url": "/workshops/traumaworkshops-ane-daniela",
+      "slug": "traumaworkshops-ane-daniela",
+      "title": "Trauma Workshops Ané & Daniela",
+      "date": "13.03.2027",
+      "price": "1 190 NOK",
+      "location": "Prindsen Yoga & Therapy, Storgata 36C, Oslo, Norway",
+      "imageUrl": "https://danielatorp.no/images/promo-small.jpg"
+    },
+    {
+      "text": "20.02.2027 - The Art of Pleasing a Man (2 800 NOK)",
+      "url": "/workshops/umeni-potesit-muze",
+      "slug": "umeni-potesit-muze",
+      "title": "The Art of Pleasing a Man",
+      "date": "20.02.2027",
+      "price": "2 800 NOK",
+      "location": "Presence Center, Oslo",
+      "imageUrl": "https://danielatorp.com/images/9-1024x1024.jpg"
+    },
+    {
+      "text": "21.02.2027 - The Art of Pleasing a Woman (2 800 NOK)",
+      "url": "/workshops/umeni-potesit-zenu",
+      "slug": "umeni-potesit-zenu",
+      "title": "The Art of Pleasing a Woman",
+      "date": "21.02.2027",
+      "price": "2 800 NOK",
+      "location": "Presence Center, Oslo",
+      "imageUrl": "https://danielatorp.com/images/2-1024x1024.jpg"
+    },
+    {
+      "text": "5.–7.02.2027 (IMBOLC) · 30.4.–2.5.2027 (BELTANE) - Female Essence and Life Force (3 200 NOK)",
+      "url": "/workshops/zenska-esence-no",
+      "slug": "zenska-esence-no",
+      "title": "Female Essence and Life Force",
+      "date": "5.–7.02.2027 (IMBOLC) · 30.4.–2.5.2027 (BELTANE)",
+      "price": "3 200 NOK",
+      "location": "",
+      "imageUrl": "https://danielatorp.com/images/1.jpg"
     }
   ],
   "SHE": [
     {
-      "text": "03.07.2027 - TEST: SHE Sanctuary Embodiment Circle (1 250 NOK)",
-      "url": "/workshops/test-she-sanctuary-embodiment-circle",
-      "slug": "test-she-sanctuary-embodiment-circle",
-      "title": "TEST: SHE Sanctuary Embodiment Circle",
-      "date": "03.07.2027",
-      "price": "1 250 NOK",
-      "location": "SHE Academy Sanctuary, Oslo",
-      "imageUrl": "https://alansmorais.github.io/danielatorp-cms-test/images/feminine-essence.jpg"
+      "text": "13/03/2027 - Trauma Workshops Ané & Daniela (1 190 NOK)",
+      "url": "/workshops/trauma-workshops-ane-daniela",
+      "slug": "trauma-workshops-ane-daniela",
+      "title": "Trauma Workshops Ané & Daniela",
+      "date": "13/03/2027",
+      "price": "1 190 NOK",
+      "location": "Prindsen Yoga & Therapy, Storgata 36C, Oslo, Norway",
+      "imageUrl": "https://danielatorp.no/images/promo-small.jpg"
+    },
+    {
+      "text": "22 - 24/01/2027 - Play with Me 1 (6 400 NOK)",
+      "url": "/workshops/play-with-me-1",
+      "slug": "play-with-me-1",
+      "title": "Play with Me 1",
+      "date": "22 - 24/01/2027",
+      "price": "6 400 NOK",
+      "location": "Oslo, Norway",
+      "imageUrl": "https://danielatorp.no/images/playwme.jpeg"
+    },
+    {
+      "text": "29 - 31/01/2027 - Play with Me Level 2 (7 250 NOK)",
+      "url": "/workshops/play-with-me-level-2",
+      "slug": "play-with-me-level-2",
+      "title": "Play with Me Level 2",
+      "date": "29 - 31/01/2027",
+      "price": "7 250 NOK",
+      "location": "Oslo, Norway",
+      "imageUrl": "https://danielatorp.no/images/playwme.jpeg"
+    },
+    {
+      "text": "20/02/2027 - How to Please a Man (2 500 NOK)",
+      "url": "/workshops/how-to-please-a-man",
+      "slug": "how-to-please-a-man",
+      "title": "How to Please a Man",
+      "date": "20/02/2027",
+      "price": "2 500 NOK",
+      "location": "Oslo, Norway",
+      "imageUrl": "https://www.danielatorp.cz/images/9-1024x1024.jpg"
+    },
+    {
+      "text": "21/02/2027 - How to Please a Woman (2 500 NOK)",
+      "url": "/workshops/how-to-please-a-woman",
+      "slug": "how-to-please-a-woman",
+      "title": "How to Please a Woman",
+      "date": "21/02/2027",
+      "price": "2 500 NOK",
+      "location": "Oslo, Norway",
+      "imageUrl": "https://www.danielatorp.cz/images/2-1024x1024.jpg"
+    },
+    {
+      "text": "26 - 28/02/2027 - The Art of Pleasing — for Couples (8 500 NOK)",
+      "url": "/workshops/the-art-of-pleasing-for-couples",
+      "slug": "the-art-of-pleasing-for-couples",
+      "title": "The Art of Pleasing — for Couples",
+      "date": "26 - 28/02/2027",
+      "price": "8 500 NOK",
+      "location": "Oslo, Norway",
+      "imageUrl": "https://www.danielatorp.cz/images/6-1024x1024.jpg"
     }
   ],
   "workshops": {
     "NO": [
       {
-        "id": "test-sommer-intimitet-oslo",
+        "id": "Hraj-si-se-mnou",
         "brand": "NO",
         "status": "published",
         "showInDates": true,
-        "slug": "test-sommer-intimitet-oslo",
-        "title": "TEST: Sommerens Intimitetshelg i Oslo",
-        "tag": "Helgeworkshop · CMS Test",
-        "subtitle": "En dyp og trygg helg for nærhet, kroppsbevissthet og livsglede",
-        "date": "12.–13.06.2027",
-        "timing": "Lørdag 10:00–18:00 · Søndag 10:00–16:00",
-        "location": "Prindsen Yoga & Terapi, Storgata 36C, Oslo",
-        "price": "3 400 NOK",
-        "priceNote": "50 % depositum ved påmelding via Vipps #970088. Restbeløp betales 14 dager før kursstart.",
-        "shortDescription": "En test-workshop publisert fra det nye GitHub CMS-et som viser hvordan alle detaljer synkroniseres automatisk til nettsiden.",
+        "slug": "Hraj-si-se-mnou",
+        "title": "Lek med meg",
+        "tag": "Tredagers retreat",
+        "subtitle": "En tredagers reise til røttene av dine begjær og lengsler",
+        "date": "22.–24.01.2027 · Nivå 2: 29.–31.01.2027",
+        "timing": "Level 1: 22.–24. januar 2027 · Level 2: 29.–31. januar 2027. Fredag kl. 17:00 til søndag kl. 15:00.",
+        "location": "Asker Norge",
+        "price": "Level 1: 6 400 kr | Level 2: 7 250 kr",
+        "priceNote": "Priser oppgis i norske kroner for arrangementer i Norge. Ta kontakt for oppdatert kursplan og påmeldingsinformasjon.",
+        "shortDescription": "En tredagers reise til røttene av dine begjær og lengsler i trygge, samtykkebaserte rammer.",
         "fullDescription": [
-          "Velkommen til en trygg og inspirerende helgeworkshop der vi utforsker pust, tilstedeværelse og grensesetting i et rolig tempo.",
-          "Workshopen er fullstendig synkronisert fra det sentrale GitHub CMS-et, slik at endringer i tittel, dato, pris, program eller bilder oppdateres automatisk på nettsiden."
+          "Hva om det finnes langt mer i din nytelse enn det man ser ved første øyekast? Hva om du våget å forlate de vante og trygge rammene for hvordan man møter andre, og trådte inn på kink-veien – inn i et rike av uendelige muligheter der du kan skape akkurat det du drømmer om?",
+          "På denne retreaten dykker vi dypt inn i den fascinerende verdenen av samtykkebasert lek og samspill, der du kan be om nøyaktig det du ønsker å gi eller motta, og utforske hva som eventuelt holder deg tilbake i hverdagen. Grenser, begrensninger, lengsler og fantasier – alt er hjertelig velkomment.",
+          "Dette kan vekke noe uventet i deg. Når vi arbeider med våre sanne lengsler, kan sårbare punkter og gamle sår komme til overflaten – noe som gir en enestående mulighet til å møte disse delene med omsorg og helbredelse.",
+          "For alle som kjenner at det finnes noe dypere og mer levende i livet – dette er din invitasjon."
         ],
-        "quote": "Når vi gir rom for trygghet og ærlig kommunikasjon, åpner kroppen seg naturlig for mer glede og nærhet.",
+        "quote": "«Kink og bevisst lek handler ikke om å krysse grenser, men om å oppdage hvor grensene og lengslene dine egentlig bor i trygghet og gjensidig samtykke.»",
         "bulletsTitle": "Hva du lærer på workshopen:",
-        "bullets": [
-          "Pusteteknikker for ro og tilstedeværelse i kroppen",
-          "Tydelig kommunikasjon rundt grenser og ønsker",
-          "Kroppsbaserte øvelser som styrker kontakt og vitalitet",
-          "Praktiske verktøy du kan ta med inn i hverdagen"
-        ],
+        "bullets": [],
         "targetAudience": [
-          "Kvinner og menn som ønsker dypere kontakt med egen kropp",
-          "Par som vil styrke nærhet og kommunikasjon",
-          "Ingen forkunnskaper er nødvendig"
+          "For både enkeltpersoner og par",
+          "For deg som vil fordype din sensualitet og dine relasjoner",
+          "For nysgjerrige, åpne og respektfulle mennesker",
+          "Både for nybegynnere og de med tidligere erfaring"
         ],
         "whatToBring": [
-          "Behagelige klær du kan bevege deg i",
-          "Vannflaske og notatbok",
-          "Eget pledd eller sjal"
+          "Behagelige klær",
+          "Notatbok og penn",
+          "Egne lekerekvisitter dersom du har"
         ],
-        "catering": "Te, kaffe, frukt og lett snacks er inkludert begge dager.",
-        "hosts": "Daniela Torp – over 20 års erfaring innen somatisk arbeid, intimitet og relasjoner.",
+        "catering": "",
+        "hosts": "Daniela Torp & Bas van der Tang – de forener dyp kunnskap om kropp, samtykkebasert samspill, tantra og kink.",
         "daysProgram": [
           {
-            "title": "Dag 1 – Trygghet & Pust",
-            "desc": "Vi lander i rommet, utforsker grenser og bygger kroppslig tilstedeværelse."
+            "title": "Fredag: Å finne hjem i seg selv – tre inn i eget begjær",
+            "desc": "Denne dagen utforsker vi samtykke, trygghet og det å sette ord på det du ønsker, samt å ta imot det. Gjennom lekne øvelser går vi inn i hjertet av lengselen og møter vokterne som har stått i veien for å nå dit."
           },
           {
-            "title": "Dag 2 – Kontakt & Integrasjon",
-            "desc": "Vi fordyper øvelsene og integrerer verktøy for hverdagen."
-          }
-        ],
-        "testimonials": [
+            "title": "Lørdag: Det praktiske – Sanselig slaglek og binding (Impact Play & Bondage)",
+            "desc": "Vi bygger videre på rammene fra fredagen og går dypere inn i lengselens kjerne. Ta med leketøy! Praktisk veiledning i bruk av tau og pisk, med god plass til å øve i eget tempo. Hvordan forhandle, sette rammer, skape trygghet og bygge scener. Dagen avrundes med en leken kveldssamling."
+          },
           {
-            "quote": "En utrolig varm og trygg opplevelse som ga meg helt ny ro i egen kropp.",
-            "author": "Testdeltaker, Oslo"
+            "title": "Søndag: Nærvær og lekenhet – Kunsten å gi og motta ris (Spanking)",
+            "desc": "Vi lander mykt på bølgen vi har skapt og utforsker spankingens kunst. En dyp, leken og sanselig måte å samspille på. Vi tar oss god tid til jording, kontakt med kroppen og en trygg avrunding før vi reiser hjem."
           }
         ],
-        "imageUrl": "https://alansmorais.github.io/danielatorp-cms-test/images/feminine-essence.jpg",
-        "heroImageUrl": "https://alansmorais.github.io/danielatorp-cms-test/images/feminine-essence.jpg",
+        "testimonials": [],
+        "imageUrl": "https://danielatorp.no/images/playwme.jpeg",
+        "heroImageUrl": "https://danielatorp.no/images/playwme.jpeg",
         "pageUrl": "",
         "registrationUrl": "",
-        "updatedAt": "2026-12-11T09:30:00.000Z"
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "zenska-esence-no",
+        "brand": "NO",
+        "status": "published",
+        "showInDates": true,
+        "slug": "zenska-esence-no",
+        "title": "Kvinneessens og livskraft",
+        "tag": "Årstidssamlinger for kvinner",
+        "subtitle": "Fire årstidsmøter for kvinner dedikert til ekte hvile, tilstedeværelse og fornyelse",
+        "date": "5.–7.02.2027 (IMBOLC) · 30.4.–2.5.2027 (BELTANE)",
+        "timing": "Helgesamlinger: ankomst fredag kl. 16:00, programstart kl. 17:00 og avslutning søndag kl. 15:00.",
+        "location": "Larvik / Oslo (Norge)",
+        "price": "Woman Vital Essence (IMBOLC / BELTANE): 4 350 kr | SAMHAIN: 3 650 kr",
+        "priceNote": "Reserver én samling eller en helhetlig årspakke for alle fire samlingene.",
+        "shortDescription": "Knytt kontakt med din feminine urkraft og sanselige livsenergi gjennom fire årstidsmøter.",
+        "fullDescription": [
+          "I løpet av året møtes vi til fire kvinnesamlinger dedikert til ekte hvile og egenomsorg. Ikke overfladisk avslapning, men dyp forløsning – for kropp, sinn og indre balanse. Dette er samlinger hvor du ikke trenger å bevise noe, ikke skynde deg noe sted, eller lede noe. Et rom hvor du rett og slett bare kan være.",
+          "Hver samling er en invitasjon til å roe ned og vende tilbake til deg selv. Til å lytte til kroppen, pusten og følelsene som ofte blir skjøvet til side i hverdagens kjas og mas. Det venter skånsomt kroppsarbeid, rom for mental ro, bevisst hvile og en støttende sirkel av kvinner som holder og bærer deg.",
+          "Alt foregår i et trygt og respektfullt miljø hvor du er velkommen akkurat slik du er. Samlingen inkluderer også næringsrik mat tilberedt med kjærlighet for å støtte restitusjon og helhetlig velvære.",
+          "Du kan velge å gå gjennom hele syklusen av fire samlinger og gi deg selv næring gjennom hele året, eller delta på kun én samling – avhengig av hva du trenger mest akkurat nå. Begge veier er like velkomne."
+        ],
+        "quote": "«En rikholdig variasjon av praksiser som støtter en dypere kontakt med deg selv – dans, kroppsarbeid, energisk heling og ekstatisk forankring i kroppen.»",
+        "bulletsTitle": "Hva du lærer på workshopen:",
+        "bullets": [],
+        "targetAudience": [],
+        "whatToBring": [
+          "Behagelige klær og innesko",
+          "Vannflaske",
+          "Teppe",
+          "Sovepose eller dyne/pute"
+        ],
+        "catering": "",
+        "hosts": "",
+        "daysProgram": [
+          {
+            "title": "Imbolc (5.–7. februar 2027)",
+            "desc": "Barndom & røtter: Oppdag din lekne natur, hel barndommens sår og forstå hvordan familierelasjoner former dine overbevisninger. Knytt kontakt med røttene dine og finn emosjonell støtte for å nære ditt indre barn."
+          },
+          {
+            "title": "Ostara – en feiring av livet (20. mars 2027)",
+            "desc": "Feiring av livet: Vi feirer livet og vårens ankomst sammen. Det er ingen pengeavgift; vi samles rundt et stort felles måltid, og hver deltaker tar med frukt eller nøtter."
+          },
+          {
+            "title": "Beltane (30. april–2. mai 2027)",
+            "desc": "Ungdom & selverkjennelse: Favn din sensualitet, lær å elske deg selv og sett sunne grenser. Møt ungdomstidens utfordringer, skam, skyld og identitetssøken. Lær kunsten å samtykke og fullstendig selvaksept."
+          },
+          {
+            "title": "Lughnasad (04.07. – 05.07.2026)",
+            "desc": "Morskap & egenkraft: Favn kroppen din, ta imot kraften i lyst og livmor, og gi slipp på gamle traumer. Tre inn i svangerskapets magi, fødselens skjønnhet og kunsten å skape bevisst."
+          },
+          {
+            "title": "Samhain (7.–8. november 2026)",
+            "desc": "Visdom & ro: Favn modningen, finn ro i din sanselige visdom og oppdag overgangsalderens skjønnhet. Gjenopprett kontakten med din dype intuisjon og lær kunsten å ikke dømme."
+          }
+        ],
+        "testimonials": [],
+        "imageUrl": "https://danielatorp.no/images/1.jpg",
+        "heroImageUrl": "https://danielatorp.no/images/1.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "jen-pro-pary",
+        "brand": "NO",
+        "status": "published",
+        "showInDates": true,
+        "slug": "jen-pro-pary",
+        "title": "Kunsten å tilfredsstille – for par",
+        "tag": "Workshop for par",
+        "subtitle": "Gjenoppdag gnisten og den dype intimiteten i parforholdet",
+        "date": "26.–28.02.2027",
+        "timing": "1 dag (10:00 – 18:00) eller helgesamling",
+        "location": "Oslo (Norge)",
+        "price": "Only for Couples: 8 500 kr (per par)",
+        "priceNote": "Pris per par. Ta kontakt for oppdaterte arrangementsdatoer i Oslo og online oppfølging.",
+        "shortDescription": "Gjenoppdag nærheten og den dype gnisten i parforholdet gjennom samspill og bevisst berøring.",
+        "fullDescription": [
+          "Oppdag hva menn og kvinner virkelig ønsker i intimitet. Lær å gi, ta imot, berøre og kommunisere… med full tilstedeværelse og bevissthet.",
+          "Føler du også noen ganger at partneren din kommer fra en helt annen planet? Kvinner er ofte et mysterium for menn, og menn kan fremstå som enkle for kvinner – men sannheten er langt mer nyansert og dyp.",
+          "Denne unike workshopen for par er skapt for alle som ønsker å fordype samlivet, forstå egne og partnerens intime behov, og bli trygge, kjærlige elskere i et støttende og respektfullt rom."
+        ],
+        "quote": "«Intimitet handler ikke om å prestere, men om å tørre å slippe masken og møte partneren med ekte nysgjerrighet og kjærlig nærvær.»",
+        "bulletsTitle": "Hva du lærer på workshopen:",
+        "bullets": [
+          "For kvinner: Oppdag at mannens seksualitet ikke bare handler om hurtighet og prestasjon, men rommer dype følelser",
+          "For kvinner: Lær teknikken for tantrisk lingammassasje og bevisst nærvær",
+          "For kvinner: Få større trygghet, frihet og ro i intimiteten",
+          "For kvinner: Lær hvordan du stiller deg inn på partneren selv i hverdagens travle faser",
+          "For kvinner: Forstå hvordan du sanser mannens kropp og gir ham oppmerksomhet med respekt og helhetlig nytelse",
+          "For menn: Lær å lese partnerens sanne signaler for lyst, og skap trygghet der hun våger å åpne seg",
+          "For menn: Lær å berøre en kvinne varsomt og sanse hennes fineste responser",
+          "For menn: Få praktiske, ærlige og verdifulle verktøy for samspill",
+          "For menn: Forstå hvorfor kvinnens rytme krever tålmodighet og tilstedeværelse",
+          "For menn: Lær hemmelighetene bak intim massasje av kvinnekroppen og de sanselige reflekspunktene"
+        ],
+        "targetAudience": [
+          "For par i alle livsfaser",
+          "For de som vil fordype sin seksualitet og parrelasjon",
+          "For nysgjerrige, åpne og respektfulle deltakere",
+          "Både for nybegynnere og de med tidligere erfaring"
+        ],
+        "whatToBring": [
+          "Behagelige klær",
+          "Notatbok og penn"
+        ],
+        "catering": "",
+        "hosts": "",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://www.danielatorp.cz/images/6-1024x1024.jpg",
+        "heroImageUrl": "https://www.danielatorp.cz/images/6-1024x1024.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "umeni-potesit-zenu",
+        "brand": "NO",
+        "status": "published",
+        "showInDates": true,
+        "slug": "umeni-potesit-zenu",
+        "title": "Kunsten å tilfredsstille en kvinne",
+        "tag": "Workshop for menn",
+        "subtitle": "Bli en oppmerksom, trygg og dypt nærværende elsker",
+        "date": "21.02.2027",
+        "timing": "1 dag (10:00 – 18:00)",
+        "location": "Oslo (Norge)",
+        "price": "How to Please a Woman: 2 500 kr",
+        "priceNote": "Inkluderer undervisning, materiell og veiledning i trygge rammer.",
+        "shortDescription": "Bli en oppmerksom, trygg og dypt nærværende elsker gjennom dyp forståelse og sanselig berøring.",
+        "fullDescription": [
+          "En praktisk og respektfull workshop der du lærer hemmelighetene bak kvinnelig nytelse, langsom berøring, energiflyt og emosjonell trygghet.",
+          "Mange menn har et oppriktig ønske om å gi kvinnen den beste opplevelsen, men kjenner på usikkerhet eller frustrasjon over at de vanlige metodene ikke ser ut til å fungere.",
+          "På denne workshopen avmystifiserer vi kvinnekroppen og hennes lystkurve. Du lærer hvordan kvinnens nervesystem reagerer på trygghet, oppmerksomhet og tempo, og hvordan du som mann kan bli en bevisst, trygg og avslappet elsker."
+        ],
+        "quote": "«Når en mann forstår kvinnens rytme og lærer å møte henne uten hastverk, åpner det seg en hel verden av dyp nytelse og gjensidig tillit.»",
+        "bulletsTitle": "Hva du lærer på workshopen:",
+        "bullets": [
+          "Kvinnens anatomi, erogene soner og de dypere lagene av opphisselse",
+          "Tantrisk yoni-massasje med respekt, varme og full tilstedeværelse",
+          "Hvordan skape en atmosfære der kvinnen kan slappe fullstendig av",
+          "Kommunikasjon uten ord: Lesing av kroppsspråk, pust og mikrobevegelser",
+          "Avspenning av egne prestasjonskrav og trygghet i egen maskulinitet"
+        ],
+        "targetAudience": [],
+        "whatToBring": [
+          "Behagelige klær",
+          "Notatbok og penn"
+        ],
+        "catering": "",
+        "hosts": "",
+        "daysProgram": [],
+        "testimonials": [
+          {
+            "quote": "En helt utrolig øyeåpnende opplevelse. Daniela formidler med en naturlighet og verdighet som gjør at all usikkerhet forsvinner.",
+            "author": "Martin K."
+          }
+        ],
+        "imageUrl": "https://www.danielatorp.cz/images/2-1024x1024.jpg",
+        "heroImageUrl": "https://www.danielatorp.cz/images/2-1024x1024.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "tajemstvi-panevniho-dna",
+        "brand": "NO",
+        "status": "published",
+        "showInDates": false,
+        "slug": "tajemstvi-panevniho-dna",
+        "title": "Bekkenbunnens hemmeligheter",
+        "tag": "Workshop for kvinner",
+        "subtitle": "Møt din nye beste venn – en helhetlig opplevelsesworkshop for kvinner",
+        "date": "",
+        "timing": "Dagsseminar (10:00 – 17:30)",
+        "location": "Hurdal (Norge)",
+        "price": "Veiledende 2 200 kr (kontakt for dato i Norge)",
+        "priceNote": "Inkluderer personlig hefte med øvelser for hjemmepraksis.",
+        "shortDescription": "Gjenopprett kontakten med bekkenbunnens styrke, smidighet og feminine livskraft.",
+        "fullDescription": [
+          "Uansett om du ønsker å bli gravid, få et rikere og mer tilfredsstillende sexliv, eller om du sliter med gynekologiske plager – på denne workshopen vil du bli kjent med din nye beste venn: bekkenbunnen din.",
+          "Vi arbeider etter den anerkjente 3×3-metoden fra Skolen for bekkenbunn ved Renata Skálová, som forener det fysiske, det emosjonelle og det energetiske planet.",
+          "Glem alt du har hørt om hard knipetrening på helsestudio. Bekkenbunnen er et levende, pustende senter for livskraft som trenger like mye avspenning og elastisitet som styrke."
+        ],
+        "quote": "",
+        "bulletsTitle": "Hva du lærer på workshopen:",
+        "bullets": [],
+        "targetAudience": [],
+        "whatToBring": [
+          "Myke treningsklær",
+          "Varmt teppe",
+          "Notatbok"
+        ],
+        "catering": "",
+        "hosts": "",
+        "daysProgram": [
+          {
+            "title": "1. Kroppens plan: Helseøvelser for bekkenbunnen",
+            "desc": "Lær bekkenbunnens ulike lag og hvordan du kjenner dem igjen. Enkle teknikker for avspenning og styrking. Her handler det om funksjon og smidighet – vi rydder opp i vanlige misforståelser og lærer deg å bruke bekkenbunnspumpen i hverdagen."
+          },
+          {
+            "title": "2. Det emosjonelle plan: Psykosomatikk og bioenergetikk",
+            "desc": "Vi utforsker bekkenbunnen fra et psykosomatisk perspektiv og ser på sammenhengen mellom spenninger i kroppen og opplevelsene i hverdagen vår. Vi bruker bioenergetiske øvelser spesielt rettet mot bekkenregionen."
+          },
+          {
+            "title": "3. Det energetiske plan: Sanselighet og livskraft",
+            "desc": "Vekk opp bekkenbunnens feminine energisenter. Lær hvordan pusten og oppmerksomheten kan sirkulere vitalitet til hele kroppen og gi fornyet glede og sanselighet."
+          }
+        ],
+        "testimonials": [],
+        "imageUrl": "https://www.danielatorp.cz/images/2-2-1024x1024.jpg",
+        "heroImageUrl": "https://www.danielatorp.cz/images/2-2-1024x1024.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "umeni-potesit-muze",
+        "brand": "NO",
+        "status": "published",
+        "showInDates": true,
+        "slug": "umeni-potesit-muze",
+        "title": "Kunsten å tilfredsstille en mann",
+        "tag": "Workshop for kvinner",
+        "subtitle": "Åpne døren til mannens dypere erotiske verden og opplev ekte samspill",
+        "date": "20.02.2027",
+        "timing": "1 dag (10:00 – 18:00)",
+        "location": "Oslo (Norge)",
+        "price": "How to Please a Man: 2 500 kr",
+        "priceNote": "Kurset holdes i små grupper for å sikre trygghet og individuell oppfølging.",
+        "shortDescription": "Forstå mannens dype behov, sårbarhet og emosjonelle berøring som berører hjertet.",
+        "fullDescription": [
+          "Å tilfredsstille en mann kan ved første øyekast virke enkelt og likefrem. Mange kvinner tror kanskje at det ikke krever noen dypere forståelse – at en enkel berøring her eller der er alt som skal til. Men det er en enorm forskjell mellom en rutinemessig utløsning og det å gi mannen en dyp, transformerende og sanselig opplevelse.",
+          "På denne workshopen vil du oppdage at det finnes sårbare, hemmelighetsfulle og kraftfulle lag i mannens seksualitet som de færreste kjenner til. Du vil lære hvordan du møter ham med full tilstedeværelse, sanselighet, varme og ekte forståelse.",
+          "Vi går gjennom både teori og praktiske prinsipper, og viser hvordan du gjennom bevisst og sanselig massasje (lingammassasje) kan veilede mannen til dyp og helhetlig nytelse helt uten prestasjonspress."
+        ],
+        "quote": "«Også i perioder der dere av ulike grunner ikke har tradisjonelt samleie – for eksempel under graviditet, etter fødsel eller etter operasjon – kan du med disse teknikkene gi partneren din en uforglemmelig nærhet og dyp intim nytelse.»",
+        "bulletsTitle": "Hva du får ut av workshopen:",
+        "bullets": [
+          "Forstå mannens indre verden: Få innsikt i forskjellene mellom kvinnelig og mannlig opplevelse av seksualitet",
+          "Styrket trygghet og selvtillit: Føl deg trygg, sensuell og fri i din rolle som elskerinne",
+          "Tantriske massasjeteknikker: Lær sanselig massasje og bevisst berøring som sirkulerer energien i hele mannens kropp",
+          "Kommunikasjon om intime behov og avvæpning av mannens prestasjonspress"
+        ],
+        "targetAudience": [
+          "Har du en ny partner og ønsker å overraske ham og nå inn til et dypere nivå av nærhet?",
+          "Er dere i et langvarig parforhold og ønsker å vekke den gnistrende lidenskapen til live igjen?",
+          "Er du for tiden singel, men nysgjerrig og vil forstå mannens anatomi, psykologi og din egen kvinnelige tiltrekningskraft bedre?"
+        ],
+        "whatToBring": [
+          "Behagelige klær du trives i",
+          "Notatbok og penn"
+        ],
+        "catering": "",
+        "hosts": "",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://www.danielatorp.cz/images/9-1024x1024.jpg",
+        "heroImageUrl": "https://www.danielatorp.cz/images/9-1024x1024.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "byla-jsem-tehotna-ale",
+        "brand": "NO",
+        "status": "published",
+        "showInDates": false,
+        "slug": "byla-jsem-tehotna-ale",
+        "title": "Jeg var gravid, men …",
+        "tag": "Støtteseminar for kvinner",
+        "subtitle": "Et trygt og omsorgsfullt rom for bearbeidelse, forsoning og indre heling",
+        "date": "",
+        "timing": "Dagsseminar kl. 10:00 – 19:00",
+        "location": "Oslo (Norge)",
+        "price": "Veiledende 1 500 kr / Ta kontakt for oppsatte datoer i Norge",
+        "priceNote": "Seminaret ledes av Daniela Torp med stor faglig og menneskelig varhet.",
+        "shortDescription": "Finn forsoning, bearbeid tapet og vend tilbake til din indre livskraft i et trygt og omsorgsfullt rom.",
+        "fullDescription": [
+          "Har du mistet et barn i svangerskapet, eller måttet gå gjennom et svangerskapsavbrudd? Nå nylig, for et år siden, eller kanskje for mange år siden? Kjenner du på en sorg, sinne, tomhet eller fortvilelse som du ikke har klart å forsone deg med – eller føler du tvert imot at du har måttet stenge av for følelsene dine, også for gleden?",
+          "Føler du at du står alene med disse erfaringene, eller at omgivelsene ikke helt forstår hvor dypt dette preger kropp, hjerte og sjel?",
+          "Dette er et trygt, fortrolig og omsorgsfullt rom der du kan møte andre kvinner i samme situasjon, bli møtt uten dømmende blikk, og finne tilbake til verdighet, varme og kontakt med din egen kropp."
+        ],
+        "quote": "«Hvis du kjenner at det er på tide å gi sorgen plass, bearbeide opplevelsen og finne veien tilbake til din indre livskraft, er dette seminaret her for deg.»",
+        "bulletsTitle": "Hva du lærer på workshopen:",
+        "bullets": [],
+        "targetAudience": [],
+        "whatToBring": [
+          "Behagelige klær",
+          "Notatbok og penn"
+        ],
+        "catering": "Velsmakende vegetarisk lunsj er inkludert i kursavgiften.",
+        "hosts": "",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://www.danielatorp.cz/images/4-1-1024x1024.jpg",
+        "heroImageUrl": "https://www.danielatorp.cz/images/4-1-1024x1024.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "porod-jako-jistota",
+        "brand": "NO",
+        "status": "published",
+        "showInDates": false,
+        "slug": "porod-jako-jistota",
+        "title": "Fødsel med trygghet",
+        "tag": "Forberedelseskurs for par",
+        "subtitle": "Opplev en bevisst, trygg og harmonisk fødsel i fellesskap",
+        "date": "",
+        "timing": "Helgesamling eller dagsseminar (10:00 – 18:00)",
+        "location": "Oslo (Norge)",
+        "price": "Veiledende 3 200 kr per par / Ta kontakt for datoer i Norge",
+        "priceNote": "Vi anbefaler på det varmeste at dere deltar som et par eller sammen med fødselspartner.",
+        "shortDescription": "Bygg dyp tillit til egen kropp og forbered fødselen i trygghet sammen med partneren.",
+        "fullDescription": [
+          "I løpet av dette opplevelsesbaserte kurset vil dere på egen kropp erfare og integrere enkle, naturlige og fremfor alt velfungerende teknikker som hjelper fødselsveiene til å åpne seg harmonisk og trygt.",
+          "Vi retter et sterkt og dedikert fokus mot partneren og vedkommendes rolle under fødselen. Kjære partnere og ledsagere: Vi lærer dere nøyaktig hva dere kan gjøre i de ulike fasene for å lindre smerte, støtte hormonflyten og være den stødige, trygge støtten kvinnen trenger.",
+          "Gjennom fødselen kan dere bygge et dypt, intimt bånd. Vi tar i bruk innsikter fra somatisk arbeid og kroppens sanselige intelligens. Jeg forklarer hvordan dere utnytter kvinnekroppens naturlige visdom, hvordan oksytocin og andre fødselshormoner fungerer i praksis, og hvordan dere sammen kan åpne opp for en opplevelse av trygghet og dyp mestring."
+        ],
+        "quote": "«Det er babyen som bestemmer tidspunktet og fremdriften for fødselen – sammen utforsker vi hvordan dere best mulig kan bane vei og gjøre reisen til verden så skånsom, rolig og kjærlig som mulig.»",
+        "bulletsTitle": "Hva vi går grundig gjennom:",
+        "bullets": [
+          "Mestring av smerte og frykt: Hvordan forstå riene, avspenne bekkenbunnen og snu frykt til trygg overgivelse",
+          "Fødestillinger og smertelindring: Naturlige stillinger som gir tyngdekraften fritt spillerom og åpner bekkenet",
+          "Pusteøvelser tilpasset fødselens faser: Rolig pust som roer nervesystemet og bevarer oksygentilførselen",
+          "Sanselig berøring og massasje: Spesifikke berøringsteknikker partneren kan utføre for umiddelbar smertelindring og trygghet"
+        ],
+        "targetAudience": [],
+        "whatToBring": [
+          "Behagelige, myke klær",
+          "Øyebind eller skjerf",
+          "Varmt pledd og innesko",
+          "Massasjeolje"
+        ],
+        "catering": "Velsmakende vegetarisk lunsj er inkludert i kursavgiften.",
+        "hosts": "",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://www.danielatorp.cz/images/2-1-1024x1024.jpg",
+        "heroImageUrl": "https://www.danielatorp.cz/images/2-1-1024x1024.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "matka-a-dcera",
+        "brand": "NO",
+        "status": "published",
+        "showInDates": false,
+        "slug": "matka-a-dcera",
+        "title": "Mor og datter",
+        "tag": "Transformerende seminar",
+        "subtitle": "Bygg bro over generasjonene, finn felles forståelse og helbred relasjonen",
+        "date": "",
+        "timing": "Helgesamling eller dagsseminar",
+        "location": "Hurdal - Norge",
+        "price": "Veiledende 2 800 kr for mor og datter / Ta kontakt for datoer i Norge",
+        "priceNote": "Nedre aldersgrense for døtre er 8 år. Ekstra døtre eller bestemor er hjertelig velkomne.",
+        "shortDescription": "Lær å lytte og kommunisere med dyp respekt for den andres følelser og generasjonsbånd.",
+        "fullDescription": [
+          "Dette seminaret passer for alle døtre og mødre. Dere kan delta sammen som mor og datter, på tvers av flere generasjoner (også med bestemor, for bestemor er jo også mamma). Nedre aldersgrense for døtre er 8 år.",
+          "Vi skaper et rom der dere kan legge hverdagens konflikter til side og møte hverandre som likeverdige kvinner. Gjennom samtaler, berøring, lek og øvelser bygger vi broer over misforståelser og finner tilbake til den dype kjærligheten som alltid ligger i bunnen.",
+          "Mange mødre og døtre bærer på usagte ord og sår som har vart i årevis. Her får dere veiledning og et trygt rom til å åpne hjertene og finne felles grunn."
+        ],
+        "quote": "«Jeg vil at vi skal finne tilbake til hverandre. Jeg vil være din trygge støtte gjennom hele livet. / Mamma & Datter»",
+        "bulletsTitle": "Hva vil dere oppleve og lære?",
+        "bullets": [
+          "Lære å lytte til hverandre og kommunisere med respekt for den andres følelser",
+          "Bli bevisst på familiemønstre og ubevisste generasjonsbyrder, og lære å frigjøre både dere selv og døtrene fra dem",
+          "Få støtte og et trygt rom til å snakke om temaer som ellers skaper emosjonell avstand i relasjonen",
+          "Le, danse, hvile, pleie dere selv og knytte dypere bånd på tvers av generasjoner"
+        ],
+        "targetAudience": [],
+        "whatToBring": [
+          "Behagelige klær du føler deg feminin og vel i",
+          "Notatbok og penn"
+        ],
+        "catering": "",
+        "hosts": "",
+        "daysProgram": [],
+        "testimonials": [
+          {
+            "quote": "Tusen takk for at du åpnet øynene mine, ikke bare innen det relasjonelle feltet. En utrolig behagelig, menneskelig og trygg tilnærming fra Daniela.",
+            "author": "Lucie L."
+          }
+        ],
+        "imageUrl": "https://www.danielatorp.cz/images/2.jpg",
+        "heroImageUrl": "https://www.danielatorp.cz/images/2.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "traumaworkshops-ane-daniela",
+        "brand": "NO",
+        "status": "published",
+        "showInDates": true,
+        "slug": "traumaworkshops-ane-daniela",
+        "title": "Traumaworkshops Ané & Daniela",
+        "tag": "Én-dags workshop",
+        "subtitle": "En dag som kan endre måten du forstår deg selv og andre på",
+        "date": "21.–22.11.2026",
+        "timing": "Lørdag 13. mars 2027 kl. 10:00–19:00",
+        "location": "Prindsen Yoga & Terapi, Storgata 36C, Oslo, Norge",
+        "price": "1 190 NOK",
+        "priceNote": "Påmelding via SMS: 958 64 782.",
+        "shortDescription": "Utforsk hvordan traumer påvirker relasjoner, tilknytning og måten vi møter oss selv og andre på.",
+        "fullDescription": [
+          "Traumer påvirker hvordan vi opplever oss selv, andre mennesker og relasjonene våre. I denne workshopen utforsker vi hvordan tidligere erfaringer kan forme tilknytning, reaksjoner og mønstre i hverdagen.",
+          "Gjennom faglige innspill, praktiske demonstrasjoner og øvelser får du mulighet til å forstå mer av hvordan traumer virker, og hvordan de kan komme til uttrykk i relasjonene våre.",
+          "Workshopen passer både for deg som ønsker å forstå deg selv og relasjonene dine bedre, og for fagpersoner som arbeider med og støtter andre mennesker.",
+          "Vi skaper et respektfullt rom for læring, refleksjon og praktisk utforskning."
+        ],
+        "quote": "To dager med ny innsikt i hvordan vi formes av erfaringene våre – og hvordan vi kan møte oss selv og andre med større forståelse.",
+        "bulletsTitle": "Hva du lærer på workshopen:",
+        "bullets": [],
+        "targetAudience": [
+          "For deg som ønsker større forståelse av deg selv og egne relasjoner",
+          "For deg som vil forstå tilknytning og traumereaksjoner bedre",
+          "For fagpersoner som støtter og arbeider med andre mennesker"
+        ],
+        "whatToBring": [
+          "Behagelige klær",
+          "Notatbok og penn"
+        ],
+        "catering": "",
+        "hosts": "Anne Brit Borch Sandberg er psykiatrisk sykepleier og kognitiv terapeut, og arbeider med AIM (Anerkjennelse, Innsikt, Mestring). Hun støtter mennesker i å utforske selvforståelse gjennom kognitiv forståelse og innsikt, og i å utvikle en indre veiviser for relasjoner, egenomsorg og nye perspektiver. Daniela Torp har over 20 års erfaring med kropp, intimitet, seksualitet og relasjoner. Hun arbeider med enkeltpersoner og par gjennom coaching, kroppsbaserte og traumebevisste tilnærminger, og har utdanning i Sexological Bodywork fra California og Compassionate Trauma Therapy (2025).",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://danielatorp.no/images/web-1920---workshop.jpg",
+        "heroImageUrl": "https://danielatorp.no/images/web-1920---workshop.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
       }
     ],
     "CZ": [
       {
-        "id": "test-letni-vikend-intimity-praha",
+        "id": "umeni-potesit-zenu",
         "brand": "CZ",
         "status": "published",
         "showInDates": true,
-        "slug": "test-letni-vikend-intimity-praha",
-        "title": "TEST: Letní víkend intimity a vědomého doteku",
-        "tag": "Víkendový workshop · CMS Test",
-        "subtitle": "Bezpečný prostor pro tělo, dech a hlubší blízkost",
-        "date": "19.–20.06.2027",
-        "timing": "Sobota 10:00–18:00 · Neděle 10:00–16:00",
-        "location": "Centrum Přítomnost, Praha",
-        "price": "4 900 Kč",
-        "priceNote": "Rezervace místa po uhrazení zálohy 50 %.",
-        "shortDescription": "Testovací workshop z centrálního GitHub CMS pro ověření automatické synchronizace na český web.",
+        "slug": "umeni-potesit-zenu",
+        "title": "Umění potěšit ženu",
+        "tag": "Workshop pro muže",
+        "subtitle": "Staňte se skvělým a vnímavým milencem.",
+        "date": "10.1.2027",
+        "timing": "Sobota 10:00 – 18:00",
+        "location": "Praha / Kamenný Újezd",
+        "price": "2 900 Kč / osoba",
+        "priceNote": "Cena za osobu. V ceně je drobné občerstvení, čaj a studijní materiály.",
+        "shortDescription": "Praktický a respektující workshop, kde porozumíte tajemství ženského potěšení, pomalému vědomému doteku a vytváření pocitu hlubokého bezpečí.",
         "fullDescription": [
-          "Víkendové setkání zaměřené na vědomý dotek, hranice a práci s dechem v bezpečném a respektujícím prostředí.",
-          "Veškeré detaily tohoto workshopu se načítají automaticky z centrálního GitHub CMS."
+          "Praktický a respektující workshop pro muže, kde porozumíte tajemství ženského potěšení, pomalému vědomému doteku a vytváření pocitu hlubokého bezpečí.",
+          "Ženské tělo funguje jinak než mužské. Reaguje na tempo, uvolnění nervového systému, důvěru a jemné signály pozornosti.",
+          "Na workshopu se naučíte, jak vnímat dech a reakce partnerky, jak překonat tlak na výkon a jak proměnit dotek v hluboký prožitek vzájemného propojení."
         ],
-        "quote": "Skutečná blízkost začíná v okamžiku, kdy se cítíme v bezpečí sami se sebou.",
-        "bulletsTitle": "Co si z workshopu odnesete:",
+        "quote": "",
+        "bulletsTitle": "Co vás čeká:",
         "bullets": [
-          "Praktické dechové techniky pro uvolnění napětí",
-          "Jistotu v komunikaci svých hranic a přání",
-          "Hlubší vnímání vlastního těla a vitality"
+          "Pochopení anatomie a fyziologie ženského vzrušení",
+          "Vědomý, pomalý dotek bez spěchu a tlaku na výsledek",
+          "Jak budovat u ženy pocit bezpečí a hluboké důvěry",
+          "Komunikace v ložnici beze strachu z odmítnutí či nepochopení"
         ],
         "targetAudience": [
-          "Jednotlivci i páry hledající větší autenticitu",
-          "Není nutná žádná předchozí zkušenost"
+          "Muži každého věku, kteří chtějí prohloubit intimitu se svou partnerkou a lépe porozumět ženské sexualitě."
         ],
-        "whatToBring": [
-          "Pohodlné oblečení",
-          "Láhev na vodu a zápisník"
-        ],
-        "catering": "Čaj, káva a drobné občerstvení zajištěno po oba dny.",
-        "hosts": "Daniela Torp – lektorka somatické práce a intimity s více než 20letou praxí.",
-        "daysProgram": [
-          {
-            "title": "Den 1 – Bezpečí a hranice",
-            "desc": "Úvodní naladění, dech a vědomá práce s hranicemi."
-          },
-          {
-            "title": "Den 2 – Blízkost a integrace",
-            "desc": "Prohloubení praxe a přenos do běžného života."
-          }
-        ],
-        "testimonials": [
-          {
-            "quote": "Nádherně vedený víkend s obrovským respektem a laskavostí.",
-            "author": "Testovací účastnice, Praha"
-          }
-        ],
-        "imageUrl": "https://alansmorais.github.io/danielatorp-cms-test/images/feminine-essence.jpg",
-        "heroImageUrl": "https://alansmorais.github.io/danielatorp-cms-test/images/feminine-essence.jpg",
+        "whatToBring": [],
+        "catering": "",
+        "hosts": "",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://www.danielatorp.cz/images/2-1024x1024.jpg",
+        "heroImageUrl": "https://www.danielatorp.cz/images/2-1024x1024.jpg",
         "pageUrl": "",
         "registrationUrl": "",
-        "updatedAt": "2026-12-11T09:30:00.000Z"
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "umeni-potesit-muze",
+        "brand": "CZ",
+        "status": "published",
+        "showInDates": true,
+        "slug": "umeni-potesit-muze",
+        "title": "Umění potěšit muže",
+        "tag": "Workshop pro ženy",
+        "subtitle": "Staňte se skvělou a vnímavou milenkou.",
+        "date": "9.1.2027",
+        "timing": "Neděle 10:00 – 18:00",
+        "location": "Praha / Kamenný Újezd",
+        "price": "2 900 Kč / osoba",
+        "priceNote": "Cena za osobu. V ceně jsou výukové materiály a občerstvení.",
+        "shortDescription": "Poznejte mužský vnitřní svět, jeho potřebu přijetí a doteku, který proniká hluboko pod povrch běžné tělesnosti.",
+        "fullDescription": [
+          "Poznejte mužský vnitřní svět, jeho skryté touhy, potřebu přijetí a doteku, který proniká hluboko pod povrch běžné tělesnosti.",
+          "Muži často čelí tichému tlaku na neustálou připravenost, výkon a tvrdost. Přitom právě skrze něžné, vědomé a nesoudící přijetí se v nich probouzí hluboká oddanost a vášeň.",
+          "Tento workshop je jemným a bezpečným prostorem pro ženy, které chtějí objevovat tajemství mužské energie s láskou a pochopením."
+        ],
+        "quote": "",
+        "bulletsTitle": "Co vás čeká:",
+        "bullets": [
+          "Odhalení nejčastějších mýtů o mužské sexualitě",
+          "Jak muži pomoci uvolnit napětí a stres v těle",
+          "Umění přítomného a citlivého doteku",
+          "Posílení vzájemné důvěry a intimní komunikace"
+        ],
+        "targetAudience": [
+          "Ženy, které chtějí lépe porozumět mužskému prožívání, zbavit se mýtů o mužské sexualitě a obohatit partnerský vztah."
+        ],
+        "whatToBring": [],
+        "catering": "",
+        "hosts": "",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://www.danielatorp.cz/images/9-1024x1024.jpg",
+        "heroImageUrl": "https://www.danielatorp.cz/images/9-1024x1024.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "jen-pro-pary",
+        "brand": "CZ",
+        "status": "published",
+        "showInDates": true,
+        "slug": "jen-pro-pary",
+        "title": "Umění potěšit (pro páry)",
+        "tag": "Workshop pro páry",
+        "subtitle": "Zážitkový workshop pro muže a ženy v páru.",
+        "date": "15.–17.1.2027",
+        "timing": "Víkendový formát (So–Ne)",
+        "location": "Kamenný Újezd u Nýřan",
+        "price": "2 900 Kč / osoba",
+        "priceNote": "Cena je za osobu; účastníci se přihlašují a platí jednotlivě.",
+        "shortDescription": "Znovuobjevte kouzlo intimity ve dvou. Společná cesta do dynamiky mužského a ženského principu pro udržení vášně i hluboké důvěry.",
+        "fullDescription": [
+          "Znovuobjevte kouzlo intimity ve dvou. Společná cesta do dynamiky mužského a ženského principu pro udržení vášně i hluboké důvěry.",
+          "Ve všedním shonu se snadno stane, že partneři žijí spíše jako spolubydlící či organizační tým rodiny. Intimita ustupuje do pozadí.",
+          "Tento workshop nabízí prostor pouze pro vás dva. Naučíte se rituály zpomalení, techniky vědomého doteku a způsoby, jak vyjádřit svá přání i hranice s lehkostí.",
+          "Jako dárek od nás dostanete Knihu lásky, abyste mohli „studovat“ i doma :)"
+        ],
+        "quote": "",
+        "bulletsTitle": "Co vás čeká:",
+        "bullets": [
+          "Společná dechová cvičení a zklidnění nervového systému",
+          "Praxe polarity a dynamiky přitažlivosti",
+          "Práce s hranicemi a jasnou dohodou v páru",
+          "Návrat hravosti, smíchu a radosti ze společného doteku"
+        ],
+        "targetAudience": [
+          "Partneři, kteří chtějí prohloubit své spojení, znovu zažehnout jiskru nebo se naučit novým dovednostem v bezpečném a respektujícím rámci."
+        ],
+        "whatToBring": [],
+        "catering": "",
+        "hosts": "",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://www.danielatorp.cz/images/6-1024x1024.jpg",
+        "heroImageUrl": "https://www.danielatorp.cz/images/6-1024x1024.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "tajemstvi-panevniho-dna",
+        "brand": "CZ",
+        "status": "published",
+        "showInDates": true,
+        "slug": "tajemstvi-panevniho-dna",
+        "title": "Tajemství pánevního dna",
+        "tag": "Workshop pro ženy",
+        "subtitle": "Setkejte se se svou vnitřní energií, stabilitou a somatickou silou.",
+        "date": "Termíny na dotaz",
+        "timing": "Jednodenní intenzivní kurz (10:00 – 17:00)",
+        "location": "Praha / Plzeň",
+        "price": "2 250 Kč",
+        "priceNote": "Vhodné i pro ženy po gynekologických operacích.",
+        "shortDescription": "Objevte pánevní dno nejen jako sval, ale jako emoční a energetické centrum ženského těla. Metoda 3 rovin pro zdraví a potěšení.",
+        "fullDescription": [
+          "Pánevní dno je mnohem víc než jen skupina svalů. Je to miska, která nese naše tělo, naše emoce, sexualitu i prapůvodní životní sílu.",
+          "Mnoho žen trpí buď ochablostí, nebo naopak chronickým přetížením a křečí v oblasti pánve, což vede k bolestem zad, menstruačním potížím či ztrátě citlivosti.",
+          "Na workshopu propojujeme fyzickou anatomii s dechem, emocemi a energetickým vnímáním. Naučíte se pánevní dno nejen posilovat, ale především vědomě relaxovat."
+        ],
+        "quote": "",
+        "bulletsTitle": "Co vás čeká:",
+        "bullets": [
+          "Fyzická rovina: správné zapojení a uvolnění svalů",
+          "Emoční rovina: uvolnění potlačených emocí a strachů",
+          "Energetická rovina: rozproudění živoucí energie a vitality",
+          "Cvičení pro každý den s okamžitou úlevou"
+        ],
+        "targetAudience": [
+          "Ženy po porodu, v menopauze i mladé ženy s bolestmi v pánvi, inkontinencí nebo touhou po větším potěšení."
+        ],
+        "whatToBring": [],
+        "catering": "",
+        "hosts": "",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://www.danielatorp.cz/images/2-2-1024x1024.jpg",
+        "heroImageUrl": "https://www.danielatorp.cz/images/2-2-1024x1024.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "byla-jsem-tehotna-ale",
+        "brand": "CZ",
+        "status": "published",
+        "showInDates": true,
+        "slug": "byla-jsem-tehotna-ale",
+        "title": "Byla jsem těhotná, ale…",
+        "tag": "Podpůrný workshop",
+        "subtitle": "Uvolněte zranění a smutky minulosti v bezpečném a chápavém kruhu.",
+        "date": "11.4.2027",
+        "timing": "Sobota 10:00 – 17:00",
+        "location": "Klidný ateliér v přírodě",
+        "price": "990 Kč",
+        "priceNote": "Maximální počet účastnic je 8 pro zajištění bezpečí a intimity.",
+        "shortDescription": "Citlivý a láskyplný prostor pro ženy, které prošly ztrátou miminka, potratem či přerušením těhotenství.",
+        "fullDescription": [
+          "Téma ztráty miminka bývá ve společnosti stále tabu. Žena často zůstává se svou bolestí, výčitkami a prázdnotou úplně sama.",
+          "Tento workshop je bezpečným přístavem, kde nemusíte nic skrývat. V kruhu žen se stejnou zkušeností dostane váš příběh plný prostor a respekt.",
+          "Skrze jemné rituály, somatickou péči a uctění přechodu pomáháme tělu i duši najít smíření, pokoj a návrat k životní radosti."
+        ],
+        "quote": "",
+        "bulletsTitle": "Co vás čeká:",
+        "bullets": [
+          "Bezpečný prostor bez hodnocení a nevyžádaných rad",
+          "Práce s tělovou pamětí dělohy a pánve",
+          "Rituál rozloučení a uctění duše miminka",
+          "Znovunalezení důvěry ve své tělo a budoucnost"
+        ],
+        "targetAudience": [
+          "Všechny ženy, které nesou v srdci nevyslovený smutek ze ztráty nenarozeného dítěte."
+        ],
+        "whatToBring": [],
+        "catering": "",
+        "hosts": "",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://www.danielatorp.cz/images/4-1-1024x1024.jpg",
+        "heroImageUrl": "https://www.danielatorp.cz/images/4-1-1024x1024.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "porod-jako-jistota",
+        "brand": "CZ",
+        "status": "published",
+        "showInDates": true,
+        "slug": "porod-jako-jistota",
+        "title": "Porod jako jistota",
+        "tag": "Příprava na porod",
+        "subtitle": "Získejte naprostou důvěru v sebe sama a své tělo před porodem.",
+        "date": "Průběžně během roku",
+        "timing": "Víkendový seminář",
+        "location": "Praha / Kamenný Újezd",
+        "price": "990 Kč / žena; doprovod +400 Kč",
+        "priceNote": "Základní cena za účast; doprovod +400 Kč je nutné řešit zvlášť. Doporučeno od 28. týdne těhotenství.",
+        "shortDescription": "Předporodní příprava zaměřená na somatickou inteligenci ženy, práci s dechem a odstranění strachu z porodu.",
+        "fullDescription": [
+          "Porod nemusí být traumatem ani bojem. Může být hlubokým iniciačním okamžikem, který ženu naplní obrovskou vnitřní silou.",
+          "Strach a panika stahují tělo a zvyšují vnímání bolesti. Na workshopu se učíme, jak přepnout nervový systém do klidového režimu oxytocinu a endorfinů.",
+          "Ukážeme si úlevové polohy, techniky práce s hlasem a dechem a jak může partner poskytnout pevnou oporu bez zmatku."
+        ],
+        "quote": "",
+        "bulletsTitle": "Co vás čeká:",
+        "bullets": [
+          "Fyziologie porodu z pohledu tělesné moudrosti",
+          "Jak proměnit strach ve spojence a soustředění",
+          "Praktické úlevové techniky, rebozo šátky a dotek",
+          "Příprava na bonding a první dny s novorozencem"
+        ],
+        "targetAudience": [
+          "Těhotné ženy (i se svými partnery), které chtějí prožít porod jako posilující a vědomý zážitek."
+        ],
+        "whatToBring": [],
+        "catering": "",
+        "hosts": "",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://www.danielatorp.cz/images/2-1-1024x1024.jpg",
+        "heroImageUrl": "https://www.danielatorp.cz/images/2-1-1024x1024.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "matka-a-dcera",
+        "brand": "CZ",
+        "status": "published",
+        "showInDates": true,
+        "slug": "matka-a-dcera",
+        "title": "Matka a dcera",
+        "tag": "Vztahový workshop",
+        "subtitle": "Naučte se naslouchat a komunikovat s úctou k citům a hranicím druhé.",
+        "date": "10.4.2027",
+        "timing": "Víkendový workshop",
+        "location": "Kamenný Újezd u Nýřan",
+        "price": "2 250 Kč / dvojice; další členka rodiny +500 Kč",
+        "priceNote": "Cena za dvojici; další členka rodiny +500 Kč se musí řešit zvlášť.",
+        "shortDescription": "Propojení dvou nejdůležitějších žen v rodové linii. Léčení generačních nedorozumění a prohloubení sesterské i mateřské lásky.",
+        "fullDescription": [
+          "Vztah mezi matkou a dcerou bývá jedním z nejkrásnějších, ale i nejkomplikovanějších vztahů v životě ženy.",
+          "Často se v něm střetávají očekávání, nevyslovené výčitky, strach z odmítnutí nebo snaha o přílišnou kontrolu.",
+          "V bezpečném a láskyplném prostředí společně projdeme cestu od vzájemných zranění k pochopení, odpuštění a radostnému spojení dvou dospělých bytostí."
+        ],
+        "quote": "",
+        "bulletsTitle": "Co vás čeká:",
+        "bullets": [
+          "Pochopení vývojových fází a potřeb druhé",
+          "Zdravé odpoutání a nastavení pevných hranic s láskou",
+          "Uzdravení rodové linie ženského rodu",
+          "Rituál požehnání a oslavy vzájemného pouta"
+        ],
+        "targetAudience": [
+          "Matky a jejich dcery (od dospívání po dospělý věk), které si přejí otevřený, laskavý a vyrovnaný vztah."
+        ],
+        "whatToBring": [],
+        "catering": "",
+        "hosts": "",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://www.danielatorp.cz/images/2.jpg",
+        "heroImageUrl": "https://www.danielatorp.cz/images/2.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "Hraj-si-se-mnou",
+        "brand": "CZ",
+        "status": "published",
+        "showInDates": true,
+        "slug": "Hraj-si-se-mnou",
+        "title": "Hraj si se mnou",
+        "tag": "Prožitkový workshop",
+        "subtitle": "Třídenní cesta ke kořenům vašich hlubokých tužeb a přání.",
+        "date": "11.–13.12.2026",
+        "timing": "Pátek 11. 12.: 17:00–21:00\nSobota 12. 12.: 10:00–23:00\nNeděle 13. 12.: 10:00–15:00",
+        "location": "Kamenný Újezd 38, Nýřany",
+        "price": "5 400 Kč",
+        "priceNote": "",
+        "shortDescription": "Intenzivní prožitkový víkend plný hravosti, somatické přítomnosti a objevování autentické touhy bez studu.",
+        "fullDescription": [
+          "Dospělý život je plný povinností, plánování a kontroly. Často zapomínáme, jaké to je být fascinován přítomným okamžikem a bezprostřední hrou.",
+          "Workshop Hraj si se mnou je 3denní ponor do světa smyslů, doteku, tance a objevování toho, co vám skutečně přináší radost.",
+          "Vše probíhá v jasně ukotvených pravidlech souhlasu (Wheel of Consent) a respektu k osobním limitům. Nikdo není do ničeho nucen."
+        ],
+        "quote": "",
+        "bulletsTitle": "Co vás čeká:",
+        "bullets": [
+          "Kolo souhlasu a umění říkat jasné ANO i NE",
+          "Hravé somatické techniky probouzející spontaneitu",
+          "Uvolnění mentální kontroly a probuzení těla",
+          "Podpůrná komunita lidí naladěných na stejnou vlnu"
+        ],
+        "targetAudience": [
+          "Jednotlivci i páry hledající hlubší uvolnění, radost ze své tělesnosti a chuť hrát si v bezpečných mantinelech."
+        ],
+        "whatToBring": [],
+        "catering": "",
+        "hosts": "",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://www.danielatorp.cz/images/playwme.jpeg",
+        "heroImageUrl": "https://www.danielatorp.cz/images/playwme.jpeg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "zenska-esence-no",
+        "brand": "CZ",
+        "status": "published",
+        "showInDates": true,
+        "slug": "zenska-esence-no",
+        "title": "Ženská esence a životní síla",
+        "tag": "Sezónní cyklus pro ženy",
+        "subtitle": "Čtyři sezónní setkání pro ženy věnovaná skutečnému odpočinku, přítomnosti a obnově.",
+        "date": "23.–25.4.2027",
+        "timing": "Pátek 17:00 – Neděle 15:00",
+        "location": "Kamenný Újezd 38, Nýřany",
+        "price": "2 250 Kč / setkání",
+        "priceNote": "Částku zašlete na účet 3497044044/5500 se zprávou „Ženská esence – [Název setkání]“.",
+        "shortDescription": "Komplexní roční cyklus 4 ročních období (Imbolc, Beltane, Lughnasad, Samhain) pro regeneraci, probuzení ženské síly a dechový rituál.",
+        "fullDescription": [
+          "Během roku se setkáme na čtyřech ženských setkáních věnovaných skutečnému odpočinku a péči o sebe. Nejde o povrchní relaxaci, ale o hluboké uvolnění – pro tělo, mysl a vnitřní rovnováhu.",
+          "Jsou to setkání, kde nemusíte nic dokazovat, nikam spěchat ani nic řídit. Prostor, kde jednoduše můžete jen být.",
+          "Každé setkání je pozvánkou ke zpomalení a návratu k sobě. K naslouchání tělu, dechu a pocitům, které jsou často odsunuty stranou v každodenním shonu.",
+          "Můžete projít celým cyklem čtyř setkání a dopřát si výživu po celý rok, nebo se zúčastnit pouze jednoho setkání – podle toho, co právě nejvíce potřebujete."
+        ],
+        "quote": "",
+        "bulletsTitle": "Co vás čeká:",
+        "bullets": [
+          "Tanec, somatická práce a extatické ukotvení v těle",
+          "Léčení „sesterské rány“ dechovým rituálem",
+          "Probuzení přirozené síly dělohy a vnitřního dítěte",
+          "Výživné jídlo připravené s láskou a podpora ženského kruhu"
+        ],
+        "targetAudience": [
+          "Ženy hledající prostor pro zastavení, znovunapojení na svou ženskou esenci a podporu sesterského kruhu."
+        ],
+        "whatToBring": [
+          "Pohodlné oblečení a přezůvky",
+          "Láhev na vodu",
+          "Deka",
+          "Spací pytel nebo peřina/polštář"
+        ],
+        "catering": "",
+        "hosts": "",
+        "daysProgram": [
+          {
+            "title": "Imbolc (27. 2. – 1. 3. 2026)",
+            "desc": "Dětství a kořeny: Objevte svou hravou stránku, uzdravte zranění z dětství a navažte kontakt se svými kořeny pro výživu vnitřního dítěte."
+          },
+          {
+            "title": "Beltane (23. 4. – 25. 4. 2027)",
+            "desc": "Dospívání a sebepoznání: Přijměte svou smyslnost, naučte se milovat sami sebe a nastavovat zdravé hranice. Umění souhlasu a plného sebepřijetí."
+          },
+          {
+            "title": "Lughnasad (4. 7. – 5. 7. 2026)",
+            "desc": "Mateřství a vlastní síla: Přijměte své tělo, sílu touhy a dělohy, propusťte stará traumata. Magie tvořivosti a vědomého tvoření."
+          },
+          {
+            "title": "Samhain (16. 10. – 18. 10. 2026)",
+            "desc": "Moudrost a klid: Přijměte zrání, najděte klid ve smyslové moudrosti a kráse menopauzy. Hluboká intuice a umění nesoudit."
+          }
+        ],
+        "testimonials": [],
+        "imageUrl": "https://www.danielatorp.cz/images/1.jpg",
+        "heroImageUrl": "https://www.danielatorp.cz/images/1.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
       }
     ],
     "EN": [
       {
-        "id": "test-summer-intimacy-retreat-oslo",
+        "id": "Hraj-si-se-mnou",
         "brand": "EN",
         "status": "published",
         "showInDates": true,
-        "slug": "test-summer-intimacy-retreat-oslo",
-        "title": "TEST: Summer Intimacy & Embodiment Weekend",
-        "tag": "Weekend Workshop · CMS Test",
-        "subtitle": "A grounded, trauma-informed weekend for presence, boundaries, and vitality",
-        "date": "26.–27.06.2027",
-        "timing": "Saturday 10:00–18:00 · Sunday 10:00–16:00",
-        "location": "Prindsen Yoga & Terapi, Storgata 36C, Oslo",
-        "price": "3 400 NOK",
-        "priceNote": "50% deposit secures your spot. Balance due 14 days prior.",
-        "shortDescription": "Test workshop stored in the central GitHub CMS to verify automatic publishing across the English website.",
+        "slug": "Hraj-si-se-mnou",
+        "title": "Play with Me",
+        "tag": "Workshop",
+        "subtitle": "A three-day transformative journey to the roots of your desires",
+        "date": "22.–24.01.2027 · Level 2: 29.–31.01.2027",
+        "timing": "Friday 17:00 – Sunday 15:00 (for both levels)",
+        "location": "Nature Retreat Center, Viken",
+        "price": "Level 1: 6,400 NOK Level 2: 7,250 NOK",
+        "priceNote": "",
+        "shortDescription": "When was the last time you allowed yourself to be utterly authentic, playful, and free of judgment? 'Play with Me' is a deep, immersive weekend experience.",
         "fullDescription": [
-          "Join us for an intimate, grounded weekend exploring breathwork, nervous-system safety, and authentic connection.",
-          "All fields on this page are synced automatically from the unified GitHub CMS."
+          "When was the last time you allowed yourself to be utterly authentic, playful, and free of judgment? 'Play with Me' is a deep, immersive weekend experience.",
+          "Through movement, somatic bodywork, experiential exercises, and group connection, we shed societal masks and unlock the creative, vital life energy residing in our instincts."
         ],
-        "quote": "When safety and curiosity meet, the body remembers how to soften and come alive.",
-        "bulletsTitle": "What you will learn:",
+        "quote": "",
+        "bulletsTitle": "What will we explore together?",
         "bullets": [
-          "Somatic breathwork for regulation and vitality",
-          "Clear, compassionate boundary communication",
-          "Embodied practices for deeper intimacy and trust"
+          "Reconnecting with your intuitive body and primal innocence",
+          "Daring to voice authentic boundaries and uninhibited desires",
+          "Somatic release of stored tension, guilt, and emotional conditioning",
+          "Sensory awareness and creative expression through guided rituals",
+          "Finding balance between healthy control and total surrender"
         ],
         "targetAudience": [
-          "Individuals and couples seeking deeper embodied connection",
-          "No prior experience required"
+          "Individuals seeking a deep, uninhibited breakthrough in self-expression",
+          "Those feeling drained by work, perfectionism, or societal roles",
+          "Anyone ready to embrace full vitality, joy, and emotional liberation"
         ],
-        "whatToBring": [
-          "Comfortable clothes for movement",
-          "Water bottle and journal"
-        ],
-        "catering": "Herbal tea, coffee, fruit, and light snacks included.",
-        "hosts": "Daniela Torp – 20+ years guiding somatic intimacy, bodywork, and trauma-informed workshops.",
-        "daysProgram": [
-          {
-            "title": "Day 1 – Safety & Breath",
-            "desc": "Grounding practices, nervous system awareness, and boundaries."
-          },
-          {
-            "title": "Day 2 – Connection & Integration",
-            "desc": "Deepening presence and practical tools for daily life."
-          }
-        ],
-        "testimonials": [
-          {
-            "quote": "Deeply respectful, transformative, and practical from the very first hour.",
-            "author": "Test Participant, Oslo"
-          }
-        ],
-        "imageUrl": "https://alansmorais.github.io/danielatorp-cms-test/images/feminine-essence.jpg",
-        "heroImageUrl": "https://alansmorais.github.io/danielatorp-cms-test/images/feminine-essence.jpg",
+        "whatToBring": [],
+        "catering": "Full accommodation, vegetarian meals, and guided sessions",
+        "hosts": "Daniela Torp",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://danielatorp.com/images/playwme.jpeg",
+        "heroImageUrl": "https://danielatorp.com/images/playwme.jpeg",
         "pageUrl": "",
         "registrationUrl": "",
-        "updatedAt": "2026-12-11T09:30:00.000Z"
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "byla-jsem-tehotna-ale",
+        "brand": "EN",
+        "status": "published",
+        "showInDates": false,
+        "slug": "byla-jsem-tehotna-ale",
+        "title": "I Was Pregnant, But …",
+        "tag": "Workshop",
+        "subtitle": "Support seminar for women who experienced pregnancy loss",
+        "date": "5 December 2026",
+        "timing": "10:00 – 17:00",
+        "location": "Presence Center, Oslo",
+        "price": "2 400 NOK",
+        "priceNote": "",
+        "shortDescription": "Losing a pregnancy—whether through miscarriage, termination for medical reasons, or stillbirth—is a profound grief that is often quietly carried in isolation.",
+        "fullDescription": [
+          "Losing a pregnancy—whether through miscarriage, termination for medical reasons, or stillbirth—is a profound grief that is often quietly carried in isolation.",
+          "This workshop provides a sanctuary free of judgment or unsolicited advice. Here, your story and feelings are honored, allowing the body and heart to gently process and release the sorrow."
+        ],
+        "quote": "",
+        "bulletsTitle": "In this gentle gathering, we focus on:",
+        "bullets": [
+          "Honoring and holding space for grief, sorrow, anger, and loss",
+          "Somatic practices to gently reconcile with your body and uterus",
+          "Releasing feelings of self-blame, failure, or societal pressure",
+          "Closing rituals to give the experience a meaningful, peaceful place",
+          "Finding renewal, inner gentleness, and hope for the future"
+        ],
+        "targetAudience": [
+          "Any woman who has walked through the pain of pregnancy loss",
+          "Regardless of whether the loss was recent or years in the past",
+          "Women seeking understanding from others who share the experience"
+        ],
+        "whatToBring": [],
+        "catering": "",
+        "hosts": "Daniela Torp",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://danielatorp.com/images/4-1-1024x1024.jpg",
+        "heroImageUrl": "https://danielatorp.com/images/4-1-1024x1024.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "jen-pro-pary",
+        "brand": "EN",
+        "status": "published",
+        "showInDates": true,
+        "slug": "jen-pro-pary",
+        "title": "The Art of Pleasing (For Couples)",
+        "tag": "Workshop",
+        "subtitle": "Exclusive retreat for couples",
+        "date": "26.–28.02.2027",
+        "timing": "Friday 17:00 – Sunday 15:00",
+        "location": "Presence Center, Oslo",
+        "price": "5 400 NOK",
+        "priceNote": "",
+        "shortDescription": "Discover what men and women truly long for in intimacy. Learn to give, receive, touch, and communicate consciously.",
+        "fullDescription": [
+          "Discover what men and women truly long for in intimacy. Learn to give, receive, touch, and communicate consciously.",
+          "Does it sometimes feel as though you and your partner speak completely different languages? This unique workshop for couples provides an intimate, safe container to step out of routine, reconnect heart and body, and rediscover each other with fresh eyes."
+        ],
+        "quote": "",
+        "bulletsTitle": "What can you expect from the workshop?",
+        "bullets": [
+          "Nonviolent communication around sensitive desires and boundaries",
+          "Guided partner exercises and conscious, nourishing touch",
+          "Techniques to reawaken physical chemistry and playful romance",
+          "Safe tools for resolving emotional distance and past hurt",
+          "Shared rituals to weave deep presence into your everyday life"
+        ],
+        "targetAudience": [
+          "Couples wanting to deepen their connection and reignite attraction",
+          "Partners seeking tools to communicate needs without conflict",
+          "Couples at any stage—from new relationships to decades together"
+        ],
+        "whatToBring": [],
+        "catering": "",
+        "hosts": "Daniela Torp",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://danielatorp.com/images/6-1024x1024.jpg",
+        "heroImageUrl": "https://danielatorp.com/images/6-1024x1024.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "matka-a-dcera",
+        "brand": "EN",
+        "status": "published",
+        "showInDates": false,
+        "slug": "matka-a-dcera",
+        "title": "Mother and Daughter",
+        "tag": "Workshop",
+        "subtitle": "Transformational seminar for mothers and daughters",
+        "date": "19 December 2026",
+        "timing": "10:00 – 17:00",
+        "location": "Presence Center, Oslo",
+        "price": "3 900 NOK",
+        "priceNote": "",
+        "shortDescription": "The mother-daughter relationship is one of the most profound, complex, and emotionally charged relationships we ever experience.",
+        "fullDescription": [
+          "The mother-daughter relationship is one of the most profound, complex, and emotionally charged relationships we ever experience.",
+          "This special workshop offers mothers and adult or adolescent daughters a supportive space to step out of reactive patterns, truly listen to each other, and rebuild trust and affection."
+        ],
+        "quote": "",
+        "bulletsTitle": "Key experiences in the workshop:",
+        "bullets": [
+          "Safe exercises to voice unspoken feelings and appreciation",
+          "Understanding generational trauma and inherited behavioral patterns",
+          "Establishing healthy emotional boundaries without cutting the connection",
+          "Shared creative, grounding, and relaxing practices",
+          "Celebrating the gift of female lineage and deep mutual acceptance"
+        ],
+        "targetAudience": [
+          "Mothers and daughters (daughters aged 15 and up)",
+          "Pairs wanting to deepen their closeness or resolve long-standing friction",
+          "Mothers and daughters seeking a meaningful, memorable shared experience"
+        ],
+        "whatToBring": [],
+        "catering": "",
+        "hosts": "Daniela Torp",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://danielatorp.com/images/2.jpg",
+        "heroImageUrl": "https://danielatorp.com/images/2.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "porod-jako-jistota",
+        "brand": "EN",
+        "status": "published",
+        "showInDates": false,
+        "slug": "porod-jako-jistota",
+        "title": "Birth as Certainty",
+        "tag": "Workshop",
+        "subtitle": "Prepare body, mind, and partnership for labor and birth",
+        "date": "12 December 2026",
+        "timing": "10:00 – 17:30",
+        "location": "Presence Center, Oslo",
+        "price": "3 200 NOK",
+        "priceNote": "",
+        "shortDescription": "Childbirth is not an illness or medical crisis—it is one of the most powerful initiations of a woman's life. Trust in your body is your greatest strength.",
+        "fullDescription": [
+          "Childbirth is not an illness or medical crisis—it is one of the most powerful initiations of a woman's life. Trust in your body is your greatest strength.",
+          "In this empowering preparation seminar, expectant mothers (and their partners) gain clear tools, relaxation techniques, and inner resilience to navigate labor with serenity."
+        ],
+        "quote": "",
+        "bulletsTitle": "What will you learn and prepare for?",
+        "bullets": [
+          "The hormonal symphony of birth and how to optimize oxytocin",
+          "Breathing techniques, vocalization, and pain-management postures",
+          "How the birth partner can offer active, effective physical and emotional support",
+          "Transforming fear of labor into confidence, surrender, and strength",
+          "Creating a harmonious birth vision and navigating unexpected changes"
+        ],
+        "targetAudience": [
+          "Expectant mothers at any stage of pregnancy (2nd and 3rd trimester ideal)",
+          "Couples wanting to experience birth as a shared, empowering milestone",
+          "Mothers wanting a healing, positive subsequent birth experience"
+        ],
+        "whatToBring": [],
+        "catering": "Course materials, birth preparation handbook, and audio relaxations",
+        "hosts": "Daniela Torp",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://danielatorp.com/images/2-1-1024x1024.jpg",
+        "heroImageUrl": "https://danielatorp.com/images/2-1-1024x1024.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "tajemstvi-panevniho-dna",
+        "brand": "EN",
+        "status": "published",
+        "showInDates": false,
+        "slug": "tajemstvi-panevniho-dna",
+        "title": "Secrets of the Pelvic Floor",
+        "tag": "Workshop",
+        "subtitle": "Full-day experiential workshop for women",
+        "date": "28 November 2026",
+        "timing": "09:30 – 17:30",
+        "location": "Presence Center, Oslo",
+        "price": "2 600 NOK",
+        "priceNote": "",
+        "shortDescription": "The pelvic floor is far more than just a cluster of muscles. It is the emotional center, physical base, and creative reservoir of every woman.",
+        "fullDescription": [
+          "The pelvic floor is far more than just a cluster of muscles. It is the emotional center, physical base, and creative reservoir of every woman.",
+          "In this transformative workshop, we combine physiological knowledge, gentle somatic exercises, breathwork, and emotional awareness to heal, strengthen, and relax your pelvis."
+        ],
+        "quote": "",
+        "bulletsTitle": "Key benefits and takeaways:",
+        "bullets": [
+          "Understanding the 3 layers of the pelvic floor and their functions",
+          "Relief from chronic tension, incontinence, or postural misalignment",
+          "Cultivating sensitivity, orgasmic capacity, and vitality",
+          "Releasing old somatic memories and emotional holding patterns",
+          "Simple daily practices to maintain lifelong health and stability"
+        ],
+        "targetAudience": [
+          "Women experiencing pelvic stiffness, numbness, or weakness",
+          "Postpartum mothers seeking safe, holistic recovery",
+          "Women wanting to access their grounded feminine vitality and joy"
+        ],
+        "whatToBring": [],
+        "catering": "",
+        "hosts": "Daniela Torp",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://danielatorp.com/images/2-2-1024x1024.jpg",
+        "heroImageUrl": "https://danielatorp.com/images/2-2-1024x1024.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "traumaworkshops-ane-daniela",
+        "brand": "EN",
+        "status": "published",
+        "showInDates": true,
+        "slug": "traumaworkshops-ane-daniela",
+        "title": "Trauma Workshops Ané & Daniela",
+        "tag": "Upcoming workshop · Oslo",
+        "subtitle": "A one-day workshop exploring trauma, relationships and practical approaches.",
+        "date": "13.03.2027",
+        "timing": "Saturday, 13 March 2027 · 10:00–19:00",
+        "location": "Prindsen Yoga & Therapy, Storgata 36C, Oslo, Norway",
+        "price": "1 190 NOK",
+        "priceNote": "Registration & payment via Stripe or SMS 958 64 782.",
+        "shortDescription": "A one-day workshop exploring trauma, relationships and practical approaches in a respectful, supportive learning environment.",
+        "fullDescription": [
+          "A one-day workshop exploring trauma, relationships and practical approaches in a respectful, supportive learning environment.",
+          "Join Ané and Daniela for one day of learning and reflection around trauma and relationships. The workshop combines relevant knowledge with practical demonstrations and exercises in a respectful learning environment.",
+          "It is intended for both personal and professional participants who want to explore these themes and learn in a guided setting.",
+          "Please bring comfortable clothes, a notebook and a pen."
+        ],
+        "quote": "",
+        "bulletsTitle": "What you will learn:",
+        "bullets": [],
+        "targetAudience": [
+          "Personal and professional participants exploring trauma and relationships"
+        ],
+        "whatToBring": [
+          "Comfortable clothes",
+          "Notebook and pen"
+        ],
+        "catering": "",
+        "hosts": "Ané (Anne Brit Borch Sandberg) and Daniela Torp.",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://danielatorp.no/images/promo-small.jpg",
+        "heroImageUrl": "https://danielatorp.no/images/promo-small.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "umeni-potesit-muze",
+        "brand": "EN",
+        "status": "published",
+        "showInDates": true,
+        "slug": "umeni-potesit-muze",
+        "title": "The Art of Pleasing a Man",
+        "tag": "Workshop",
+        "subtitle": "Seminar reserved for women",
+        "date": "20.02.2027",
+        "timing": "10:00 – 18:00",
+        "location": "Presence Center, Oslo",
+        "price": "2 800 NOK",
+        "priceNote": "",
+        "shortDescription": "Male sexuality is often perceived as simplistic or performance-oriented, yet men have immense potential for depth, vulnerability, and sustained pleasure.",
+        "fullDescription": [
+          "Male sexuality is often perceived as simplistic or performance-oriented, yet men have immense potential for depth, vulnerability, and sustained pleasure.",
+          "In this inspiring and confidential seminar, women learn how to understand men's energetic centers, ease pressure, and touch a man in a way that allows him to feel honored, desired, and deeply relaxed."
+        ],
+        "quote": "",
+        "bulletsTitle": "What can you look forward to?",
+        "bullets": [
+          "Understanding male erotic psychology beyond superficial myths",
+          "Tantric Lingam massage techniques: slow touch, reverence, and breathing",
+          "How to open a man to emotional closeness and mutual openness",
+          "Releasing performance anxiety and creating effortless flow",
+          "Connecting with your own feminine attraction and playful confidence"
+        ],
+        "targetAudience": [
+          "Women who wish to surprise and profoundly touch their partner",
+          "Those wanting to understand how men truly communicate their desires",
+          "Anyone seeking greater ease, joy, and freedom in erotic connection"
+        ],
+        "whatToBring": [],
+        "catering": "Tea, light nourishment, massage oils, and workbook",
+        "hosts": "Daniela Torp",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://danielatorp.com/images/9-1024x1024.jpg",
+        "heroImageUrl": "https://danielatorp.com/images/9-1024x1024.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "umeni-potesit-zenu",
+        "brand": "EN",
+        "status": "published",
+        "showInDates": true,
+        "slug": "umeni-potesit-zenu",
+        "title": "The Art of Pleasing a Woman",
+        "tag": "Workshop",
+        "subtitle": "Seminar reserved for men",
+        "date": "21.02.2027",
+        "timing": "10:00 – 18:00",
+        "location": "Presence Center, Oslo",
+        "price": "2 800 NOK",
+        "priceNote": "",
+        "shortDescription": "Are you feeling lost in intimacy with a woman? Do you want to understand how she truly feels and what opens her up to deep connection and pleasure?",
+        "fullDescription": [
+          "Are you feeling lost in intimacy with a woman? Do you want to understand how she truly feels and what opens her up to deep connection and pleasure?",
+          "A sensitive, respectful, yet profoundly practical workshop where you will discover the secrets of female pleasure, mindful touch, energy flow, and how to create genuine safety so a woman can fully surrender."
+        ],
+        "quote": "",
+        "bulletsTitle": "What will you learn and experience?",
+        "bullets": [
+          "How to read a woman's subtle body language, breath, and energy",
+          "Slow touch and awakening the full-body sensory capacity of a woman",
+          "Tantric massage principles and techniques for sensual relaxation",
+          "Creating trust and emotional safety without performance pressure",
+          "How to guide intimate encounters with presence, patience, and confidence"
+        ],
+        "targetAudience": [
+          "Men of all ages who wish to deepen their understanding of women",
+          "Those wanting to overcome insecurity, rush, or routine in intimacy",
+          "Both singles and men in long-term relationships wanting to reignite passion"
+        ],
+        "whatToBring": [],
+        "catering": "Refreshments, tea, organic snacks, and all practical materials",
+        "hosts": "Daniela Torp",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://danielatorp.com/images/2-1024x1024.jpg",
+        "heroImageUrl": "https://danielatorp.com/images/2-1024x1024.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "zenska-esence-no",
+        "brand": "EN",
+        "status": "published",
+        "showInDates": true,
+        "slug": "zenska-esence-no",
+        "title": "Female Essence and Life Force",
+        "tag": "Workshop",
+        "subtitle": "A holistic journey through the four seasons of the year",
+        "date": "5.–7.02.2027 (IMBOLC) · 30.4.–2.5.2027 (BELTANE)",
+        "timing": "",
+        "location": "",
+        "price": "3 200 NOK",
+        "priceNote": "",
+        "shortDescription": "Over the course of the year, we meet for four sacred gatherings dedicated to profound rest and self-care. Not superficial relaxation, but deep restoration for body, mind, and inner alignment.",
+        "fullDescription": [
+          "Over the course of the year, we meet for four sacred gatherings dedicated to profound rest and self-care. Not superficial relaxation, but deep restoration for body, mind, and inner alignment.",
+          "A sacred space where you have nothing to prove, nowhere to rush, and nothing to manage. Here you are welcomed simply to be, held by a warm and supportive circle of women."
+        ],
+        "quote": "",
+        "bulletsTitle": "What awaits you in the circle?",
+        "bullets": [
+          "Gentle somatic bodywork, breathwork, and intuitive movement",
+          "Deep restorative rest and meditation aligned with natural cycles",
+          "Nourishing, lovingly prepared food to support recovery and wellness",
+          "Exploring sacred sisterhood, authentic vulnerability, and shared wisdom",
+          "Awakening your womb energy, innate intuition, and cyclical power"
+        ],
+        "targetAudience": [
+          "Women in need of real rest, stillness, and restorative sanctuary",
+          "Those wanting to align their lifestyle with the seasons and female cycles",
+          "Anyone seeking an empowering, non-judgmental community of women"
+        ],
+        "whatToBring": [],
+        "catering": "",
+        "hosts": "Daniela Torp",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://danielatorp.com/images/1.jpg",
+        "heroImageUrl": "https://danielatorp.com/images/1.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
       }
     ],
     "SHE": [
       {
-        "id": "test-she-sanctuary-embodiment-circle",
+        "id": "trauma-workshops-ane-daniela",
         "brand": "SHE",
         "status": "published",
         "showInDates": true,
-        "slug": "test-she-sanctuary-embodiment-circle",
-        "title": "TEST: SHE Sanctuary Embodiment Circle",
-        "tag": "SHE Academy · CMS Test",
-        "subtitle": "An intimate evening sanctuary for sexuality, health, and feminine embodiment",
-        "date": "03.07.2027",
-        "timing": "17:30–21:00",
-        "location": "SHE Academy Sanctuary, Oslo",
-        "price": "1 250 NOK",
-        "priceNote": "Limited to 14 participants. Registration confirmed upon booking.",
-        "shortDescription": "Test workshop from the central GitHub CMS demonstrating automatic sync for SHE Academy.",
+        "slug": "trauma-workshops-ane-daniela",
+        "title": "Trauma Workshops Ané & Daniela",
+        "tag": "SHE Academy",
+        "subtitle": "Two days that can change the way you understand yourself and others",
+        "date": "13/03/2027",
+        "timing": "Saturday, 13 March 2027 · 10:00–19:00",
+        "location": "Prindsen Yoga & Therapy, Storgata 36C, Oslo, Norway",
+        "price": "1 190 NOK",
+        "priceNote": "Total price: 1,190 NOK. Registration by SMS: 958 64 782.",
+        "shortDescription": "Trauma affects how we experience ourselves, other people and our relationships. Explore how past experiences can shape attachment, reactions and everyday patterns.",
         "fullDescription": [
-          "Step into the SHE Sanctuary for an evening of guided breath, somatic awareness, and honest sisterhood.",
-          "Managed directly through the unified multi-brand GitHub CMS dashboard."
+          "Trauma affects how we experience ourselves, other people and our relationships. In this workshop, we explore how past experiences can shape attachment, reactions and patterns in everyday life.",
+          "Through professional input, practical demonstrations and exercises, you will have the opportunity to understand more about how trauma works and how it can be expressed in our relationships.",
+          "The workshop is suitable both for people who want to better understand themselves and their relationships, and for professionals who work with and support other people.",
+          "We create a respectful space for learning, reflection and practical exploration."
         ],
-        "quote": "Your body is not a problem to fix — it is a sanctuary to listen to.",
-        "bulletsTitle": "Evening highlights:",
-        "bullets": [
-          "Guided nervous-system unwinding and breathwork",
-          "Pelvic awareness and vitality practices",
-          "Safe, confidential sharing circle"
-        ],
+        "quote": "Two days of new insight into how we are shaped by our experiences—and how we can meet ourselves and others with greater understanding.",
+        "bulletsTitle": "What you will learn:",
+        "bullets": [],
         "targetAudience": [
-          "Women seeking grounded community and somatic restoration"
+          "For people who want a greater understanding of themselves and their relationships",
+          "For people who want to better understand attachment and trauma responses",
+          "For professionals who support and work with other people"
         ],
         "whatToBring": [
-          "Soft, comfortable clothing",
-          "Warm socks and a water bottle"
+          "Comfortable clothes",
+          "Notebook and pen"
         ],
-        "catering": "Organic herbal infusions and nourishing snacks provided.",
-        "hosts": "Daniela Torp & SHE Academy Practitioners",
-        "daysProgram": [
-          {
-            "title": "Opening Circle",
-            "desc": "Arrival, breath, and intention setting."
-          },
-          {
-            "title": "Somatic Practice",
-            "desc": "Guided embodiment and vitality exercises."
-          }
-        ],
-        "testimonials": [
-          {
-            "quote": "I left feeling grounded, radiant, and deeply seen.",
-            "author": "SHE Sanctuary Member"
-          }
-        ],
-        "imageUrl": "https://alansmorais.github.io/danielatorp-cms-test/images/feminine-essence.jpg",
-        "heroImageUrl": "https://alansmorais.github.io/danielatorp-cms-test/images/feminine-essence.jpg",
+        "catering": "",
+        "hosts": "Anne Brit Borch Sandberg is a psychiatric nurse, cognitive therapist and AIM supervisor (Recognition, Insight, Mastery). Daniela Torp has more than 20 years of experience with the body, intimacy, sexuality and relationships, using body-based and trauma-informed approaches.",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://danielatorp.no/images/promo-small.jpg",
+        "heroImageUrl": "https://danielatorp.no/images/promo-small.jpg",
         "pageUrl": "",
         "registrationUrl": "",
-        "updatedAt": "2026-12-11T09:30:00.000Z"
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "play-with-me-1",
+        "brand": "SHE",
+        "status": "published",
+        "showInDates": true,
+        "slug": "play-with-me-1",
+        "title": "Play with Me 1",
+        "tag": "SHE Academy",
+        "subtitle": "A three-day journey into the roots of your desires and longings",
+        "date": "22 - 24/01/2027",
+        "timing": "Friday 17:00 to Sunday 15:00",
+        "location": "Oslo, Norway",
+        "price": "6 400 NOK",
+        "priceNote": "Level 1: 6,400 NOK. The source also lists Level 2 at 7,250 NOK; confirm which level and date you are registering for.",
+        "shortDescription": "Explore consensual play, boundaries, desires and fantasies in a respectful space, with opportunities for practical learning and reflection.",
+        "fullDescription": [
+          "What if there is much more to your pleasure than meets the eye? What if you dared to step beyond familiar ways of meeting others and explore a world of possibilities where you can create what you dream of?",
+          "On this retreat, we dive into consensual play and interaction, where you can ask for exactly what you want to give or receive and explore what may hold you back in everyday life. Boundaries, limitations, longings and fantasies are all welcome.",
+          "Working with genuine desires can bring vulnerable places and old wounds to the surface, offering an opportunity to meet these parts with care and healing.",
+          "For everyone who senses that there is something deeper and more alive to explore, this is your invitation."
+        ],
+        "quote": "Conscious kink and play are not about crossing boundaries, but discovering where your boundaries and longings live in safety and mutual consent.",
+        "bulletsTitle": "What you will learn:",
+        "bullets": [],
+        "targetAudience": [
+          "Individuals and couples",
+          "People who want to deepen their sensuality and relationships",
+          "Curious, open-minded and respectful participants, from beginners to experienced learners"
+        ],
+        "whatToBring": [
+          "Comfortable clothes",
+          "Notebook and pen",
+          "Your own play equipment, if you have any"
+        ],
+        "catering": "",
+        "hosts": "Daniela Torp and Bas van der Tang bring together knowledge of the body, consensual interaction, tantra and kink.",
+        "daysProgram": [
+          {
+            "title": "Friday",
+            "desc": "Consent, safety and expressing desires"
+          },
+          {
+            "title": "Saturday",
+            "desc": "Practical guidance in rope, impact play, boundaries and scene-building"
+          },
+          {
+            "title": "Sunday",
+            "desc": "Presence, playfulness, grounding and a safe closing"
+          }
+        ],
+        "testimonials": [],
+        "imageUrl": "https://danielatorp.no/images/playwme.jpeg",
+        "heroImageUrl": "https://danielatorp.no/images/playwme.jpeg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "play-with-me-level-2",
+        "brand": "SHE",
+        "status": "published",
+        "showInDates": true,
+        "slug": "play-with-me-level-2",
+        "title": "Play with Me Level 2",
+        "tag": "SHE Academy",
+        "subtitle": "A three-day retreat for deeper exploration",
+        "date": "29 - 31/01/2027",
+        "timing": "Friday 17:00 to Sunday 17:00",
+        "location": "Oslo, Norway",
+        "price": "7 250 NOK",
+        "priceNote": "Level 2: 7,250 NOK. Confirm the programme and availability with the organiser before payment.",
+        "shortDescription": "A further step in the Play with Me retreat series. Contact the organiser to confirm the exact Level 2 programme and availability.",
+        "fullDescription": [
+          "The Play with Me retreat explores consensual play and interaction in a respectful setting. Participants are invited to communicate what they want to give or receive and to explore boundaries, limitations, longings and fantasies with care.",
+          "The source lists Level 2 at 7,250 NOK. Please confirm the exact Level 2 programme, date and availability with the organiser before registering."
+        ],
+        "quote": "Conscious kink and play are about curiosity, communication, safety and mutual consent.",
+        "bulletsTitle": "What you will learn:",
+        "bullets": [],
+        "targetAudience": [
+          "Participants who want to continue exploring consensual play",
+          "Curious and respectful people who value communication and boundaries"
+        ],
+        "whatToBring": [
+          "Comfortable clothes",
+          "Notebook and pen",
+          "Your own play equipment, if you have any"
+        ],
+        "catering": "",
+        "hosts": "Daniela Torp and Bas van der Tang.",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://danielatorp.no/images/playwme.jpeg",
+        "heroImageUrl": "https://danielatorp.no/images/playwme.jpeg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "how-to-please-a-man",
+        "brand": "SHE",
+        "status": "published",
+        "showInDates": true,
+        "slug": "how-to-please-a-man",
+        "title": "How to Please a Man",
+        "tag": "SHE Academy",
+        "subtitle": "Open the door to a man’s deeper erotic world and discover genuine connection",
+        "date": "20/02/2027",
+        "timing": "10:00–18:00",
+        "location": "Oslo, Norway",
+        "price": "2 500 NOK",
+        "priceNote": "Price: 2,500 NOK. Confirm the date and availability before registering.",
+        "shortDescription": "Explore male intimacy, vulnerability, conscious touch and communication in a respectful small-group setting.",
+        "fullDescription": [
+          "Pleasing a man may seem straightforward at first. Yet there is a great difference between routine release and offering a deep, transformative and sensual experience.",
+          "This workshop explores vulnerable, often overlooked layers of male sexuality. You will learn how to meet a partner with presence, sensuality, warmth and genuine understanding.",
+          "The workshop covers theory and practical principles, including conscious, sensual lingam massage as a way to support deeper pleasure without performance pressure."
+        ],
+        "quote": "Even when intercourse is not possible or desired, conscious touch can support closeness and deep intimate pleasure.",
+        "bulletsTitle": "What you will learn:",
+        "bullets": [],
+        "targetAudience": [
+          "People who want to deepen closeness with a partner",
+          "Couples who want to rekindle passion",
+          "Curious participants who want to understand male anatomy and psychology"
+        ],
+        "whatToBring": [
+          "Comfortable clothes",
+          "Notebook and pen"
+        ],
+        "catering": "",
+        "hosts": "Led by Daniela Torp.",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://www.danielatorp.cz/images/9-1024x1024.jpg",
+        "heroImageUrl": "https://www.danielatorp.cz/images/9-1024x1024.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "how-to-please-a-woman",
+        "brand": "SHE",
+        "status": "published",
+        "showInDates": true,
+        "slug": "how-to-please-a-woman",
+        "title": "How to Please a Woman",
+        "tag": "SHE Academy",
+        "subtitle": "Become an attentive, confident and deeply present lover",
+        "date": "21/02/2027",
+        "timing": "10:00–18:00",
+        "location": "Oslo, Norway",
+        "price": "2 500 NOK",
+        "priceNote": "Price: 2,500 NOK. Confirm the date and availability before registering.",
+        "shortDescription": "A practical and respectful workshop exploring female pleasure, slow touch, communication and emotional safety.",
+        "fullDescription": [
+          "This practical and respectful workshop explores the secrets of female pleasure, slow touch, energy flow and emotional safety.",
+          "Many men genuinely want to offer a partner a wonderful experience but feel uncertain when familiar approaches do not seem to work.",
+          "The workshop demystifies the female body and patterns of desire. You will learn how the nervous system can respond to safety, attention and pace, and how to approach intimacy with greater awareness, confidence and ease."
+        ],
+        "quote": "When a man understands a woman’s rhythm and meets her without rushing, a world of deeper pleasure and mutual trust can open up.",
+        "bulletsTitle": "What you will learn:",
+        "bullets": [],
+        "targetAudience": [
+          "People who want to deepen intimacy with a partner",
+          "Couples who want to strengthen their connection",
+          "Curious participants who want to understand female pleasure and communication"
+        ],
+        "whatToBring": [
+          "Comfortable clothes",
+          "Notebook and pen"
+        ],
+        "catering": "",
+        "hosts": "Led by Daniela Torp.",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://www.danielatorp.cz/images/2-1024x1024.jpg",
+        "heroImageUrl": "https://www.danielatorp.cz/images/2-1024x1024.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "the-art-of-pleasing-for-couples",
+        "brand": "SHE",
+        "status": "published",
+        "showInDates": true,
+        "slug": "the-art-of-pleasing-for-couples",
+        "title": "The Art of Pleasing — for Couples",
+        "tag": "SHE Academy",
+        "subtitle": "Rediscover the spark and deeper intimacy in your relationship",
+        "date": "26 - 28/02/2027",
+        "timing": "Friday 17:00 to Sunday 15:00",
+        "location": "Oslo, Norway",
+        "price": "8 500 NOK",
+        "priceNote": "Price: 8,500 NOK per couple. Confirm the date and availability before registering.",
+        "shortDescription": "A couples workshop exploring communication, conscious touch and intimate needs in a supportive, respectful space.",
+        "fullDescription": [
+          "Discover what partners may want from intimacy. Learn to give, receive, touch and communicate with greater presence and awareness.",
+          "Partners can sometimes feel as though they come from different planets. Women may seem mysterious to men and men may seem simple to women, but the truth is more nuanced and deep.",
+          "This workshop is for couples who want to deepen their relationship, understand their own and their partner’s intimate needs, and grow into more confident, caring lovers in a supportive and respectful space."
+        ],
+        "quote": "Intimacy is not about performing; it is about daring to drop the mask and meet your partner with genuine curiosity and loving presence.",
+        "bulletsTitle": "What you will learn:",
+        "bullets": [],
+        "targetAudience": [
+          "Couples at every stage of a relationship",
+          "Partners who want to deepen their sexuality and connection",
+          "Curious and respectful participants, from beginners to experienced learners"
+        ],
+        "whatToBring": [
+          "Comfortable clothes",
+          "Notebook and pen"
+        ],
+        "catering": "",
+        "hosts": "Led by Daniela Torp.",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://www.danielatorp.cz/images/6-1024x1024.jpg",
+        "heroImageUrl": "https://www.danielatorp.cz/images/6-1024x1024.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "secrets-of-the-pelvic-floor",
+        "brand": "SHE",
+        "status": "hidden",
+        "showInDates": true,
+        "slug": "secrets-of-the-pelvic-floor",
+        "title": "Secrets of the Pelvic Floor",
+        "tag": "SHE Academy",
+        "subtitle": "Meet your new best friend: a holistic workshop for women",
+        "date": "Date to be confirmed",
+        "timing": "Day seminar, 10:00–17:30",
+        "location": "Oslo, Norway",
+        "price": "2 200 NOK",
+        "priceNote": "Indicative price: 2,200 NOK. Contact the organiser for a confirmed date in Norway. Includes a personal exercise booklet for home practice.",
+        "shortDescription": "Reconnect with the strength, flexibility and feminine vitality of your pelvic floor.",
+        "fullDescription": [
+          "Whether you hope to become pregnant, want a richer and more satisfying sex life, or experience gynaecological concerns, this workshop invites you to get to know your pelvic floor.",
+          "We work with the recognised 3×3 method from the School of Pelvic Floor by Renata Skálová, integrating the physical, emotional and energetic dimensions.",
+          "Forget everything you have heard about hard pelvic-floor squeezing at the gym. The pelvic floor is a living, breathing centre of vitality that needs relaxation and elasticity as much as strength."
+        ],
+        "quote": "",
+        "bulletsTitle": "What you will learn:",
+        "bullets": [],
+        "targetAudience": [],
+        "whatToBring": [
+          "Soft exercise clothes",
+          "Warm blanket",
+          "Notebook"
+        ],
+        "catering": "",
+        "hosts": "Daniela Torp",
+        "daysProgram": [
+          {
+            "title": "The body",
+            "desc": "Learn the different layers of the pelvic floor, relaxation and strengthening techniques, and everyday function and flexibility."
+          },
+          {
+            "title": "The emotional",
+            "desc": "Explore the connection between body tension and everyday experience through a psychosomatic perspective and bioenergetic exercises."
+          },
+          {
+            "title": "The energetic",
+            "desc": "Explore breath and awareness as ways to connect with vitality and sensuality throughout the body."
+          }
+        ],
+        "testimonials": [],
+        "imageUrl": "https://www.danielatorp.cz/images/2-2-1024x1024.jpg",
+        "heroImageUrl": "https://www.danielatorp.cz/images/2-2-1024x1024.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "i-was-pregnant-but",
+        "brand": "SHE",
+        "status": "hidden",
+        "showInDates": true,
+        "slug": "i-was-pregnant-but",
+        "title": "I Was Pregnant, But…",
+        "tag": "SHE Academy",
+        "subtitle": "A safe and caring space for processing, reconciliation and inner healing",
+        "date": "Date to be confirmed",
+        "timing": "Day seminar, 10:00–19:00",
+        "location": "Oslo, Norway",
+        "price": "1 500 NOK",
+        "priceNote": "Indicative price: 1,500 NOK. A vegetarian lunch is included. Contact the organiser for scheduled dates in Norway.",
+        "shortDescription": "Make space for grief, process loss and reconnect with your inner vitality in a safe and compassionate setting.",
+        "fullDescription": [
+          "Have you lost a child during pregnancy or experienced a termination, recently, a year ago or many years ago? Do you carry grief, anger, emptiness or despair that has been difficult to reconcile, or have you had to shut down your feelings, including joy?",
+          "Do you feel alone with these experiences, or that people around you do not fully understand how deeply they affect your body, heart and soul?",
+          "This is a safe, confidential and caring space where you can meet other women with similar experiences, be met without judgement, and find your way back to dignity, warmth and connection with your body."
+        ],
+        "quote": "If you feel it is time to make space for grief, process your experience and find your way back to your inner vitality, this seminar is here for you.",
+        "bulletsTitle": "What you will learn:",
+        "bullets": [],
+        "targetAudience": [],
+        "whatToBring": [
+          "Comfortable clothes",
+          "Notebook and pen"
+        ],
+        "catering": "",
+        "hosts": "Led by Daniela Torp with professional expertise and compassion.",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://www.danielatorp.cz/images/4-1-1024x1024.jpg",
+        "heroImageUrl": "https://www.danielatorp.cz/images/4-1-1024x1024.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "birth-with-confidence",
+        "brand": "SHE",
+        "status": "hidden",
+        "showInDates": true,
+        "slug": "birth-with-confidence",
+        "title": "Birth with Confidence",
+        "tag": "SHE Academy",
+        "subtitle": "Prepare for a conscious, safe and harmonious birth together",
+        "date": "Date to be confirmed",
+        "timing": "Weekend or day seminar, 10:00–18:00",
+        "location": "Oslo, Norway",
+        "price": "3 200 NOK",
+        "priceNote": "Indicative price: 3,200 NOK per couple. Vegetarian lunch is included. Contact the organiser for confirmed dates in Norway.",
+        "shortDescription": "Build trust in the body and prepare for birth with confidence alongside your partner.",
+        "fullDescription": [
+          "In this experiential course, you will practise simple, natural and effective techniques that help the birth passages open in a harmonious and safe way.",
+          "We focus on the partner’s role during birth. Partners and birth companions learn what they can do at different stages to ease pain, support the flow of hormones and offer steady, reassuring support.",
+          "Birth can build a deep intimate bond. Drawing on somatic work and the body’s sensory intelligence, we explore the body’s natural wisdom and how oxytocin and other birth hormones work in practice."
+        ],
+        "quote": "The baby determines the timing and progress of birth. Together, we explore how to make the journey into the world as gentle, calm and loving as possible.",
+        "bulletsTitle": "What you will learn:",
+        "bullets": [],
+        "targetAudience": [],
+        "whatToBring": [
+          "Comfortable, soft clothes",
+          "Eye mask or scarf",
+          "Warm blanket and indoor shoes",
+          "Massage oil"
+        ],
+        "catering": "",
+        "hosts": "Daniela Torp",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://www.danielatorp.cz/images/2-1-1024x1024.jpg",
+        "heroImageUrl": "https://www.danielatorp.cz/images/2-1-1024x1024.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
+      },
+      {
+        "id": "mother-and-daughter",
+        "brand": "SHE",
+        "status": "hidden",
+        "showInDates": true,
+        "slug": "mother-and-daughter",
+        "title": "Mother and Daughter",
+        "tag": "SHE Academy",
+        "subtitle": "Bridge generations, find mutual understanding and heal your relationship",
+        "date": "Date to be confirmed",
+        "timing": "Weekend or day seminar",
+        "location": "Oslo, Norway",
+        "price": "2 800 NOK",
+        "priceNote": "Indicative price: 2,800 NOK for a mother and daughter. The minimum age for daughters is eight; additional daughters or a grandmother are welcome. Contact the organiser for dates.",
+        "shortDescription": "Learn to listen and communicate with deep respect for each other’s feelings and generational bonds.",
+        "fullDescription": [
+          "This seminar is for daughters and mothers. You can attend together across several generations, including a grandmother; the minimum age for daughters is eight.",
+          "We create a space where you can set everyday conflicts aside and meet one another as equal women. Through conversation, touch, play and exercises, we build bridges over misunderstandings and reconnect with the deep love beneath them.",
+          "Many mothers and daughters carry unspoken words and wounds for years. Here you will have guidance and a safe space to open your hearts and find common ground."
+        ],
+        "quote": "“I want us to find our way back to each other. I want to be your safe support throughout life.” — Mother & Daughter",
+        "bulletsTitle": "What you will learn:",
+        "bullets": [],
+        "targetAudience": [],
+        "whatToBring": [
+          "Comfortable clothes you feel good in",
+          "Notebook and pen"
+        ],
+        "catering": "",
+        "hosts": "Daniela Torp",
+        "daysProgram": [],
+        "testimonials": [],
+        "imageUrl": "https://www.danielatorp.cz/images/2.jpg",
+        "heroImageUrl": "https://www.danielatorp.cz/images/2.jpg",
+        "pageUrl": "",
+        "registrationUrl": "",
+        "updatedAt": "2026-12-11T09:39:32.165Z"
       }
     ]
   }
