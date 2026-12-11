@@ -1,0 +1,1542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daniela Torp &amp; SHE Academy – Live Workshop CMS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --brand: #ee5a7a;
+      --brand-dark: #d94666;
+      --brand-soft: #fff1f4;
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #18181b;
+      --muted: #64748b;
+      --border: #e5e7eb;
+      --success: #16a34a;
+      --success-bg: #dcfce7;
+      --warn: #b45309;
+      --warn-bg: #fef3c7;
+      --danger: #dc2626;
+      --radius: 12px;
+      --shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top Bar */
+    .topbar {
+      background: #18181b;
+      color: #f4f4f5;
+      font-size: 12.5px;
+      padding: 10px 20px;
+    }
+    .topbar-inner {
+      max-width: 1180px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-weight: 500;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #f59e0b;
+      display: inline-block;
+    }
+    .dot.connected { background: #22c55e; }
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .topbar-link {
+      color: #fda4af;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .topbar-link:hover { text-decoration: underline; }
+    .btn-gh {
+      background: #27272a;
+      color: #fff;
+      border: 1px solid #3f3f46;
+      border-radius: 7px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .btn-gh:hover { background: #3f3f46; }
+    .btn-gh.connected { border-color: #22c55e; color: #86efac; }
+
+    /* Main Shell */
+    .shell {
+      max-width: 1180px;
+      margin: 24px auto 48px;
+      padding: 0 16px;
+    }
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      border-bottom: 2px solid var(--brand);
+      padding-bottom: 18px;
+      margin-bottom: 22px;
+      flex-wrap: wrap;
+    }
+    .header h1 {
+      margin: 0;
+      font-size: 24px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+    .header p {
+      margin: 5px 0 0;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .header-buttons {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      font-family: inherit;
+      transition: 0.15s;
+    }
+    .btn:hover { background: #f8fafc; }
+    .btn-primary {
+      background: var(--brand);
+      color: #fff;
+      border-color: var(--brand);
+    }
+    .btn-primary:hover { background: var(--brand-dark); border-color: var(--brand-dark); }
+    .btn-primary:disabled { opacity: 0.6; cursor: not-allowed; }
+    .btn-success {
+      background: #16a34a;
+      color: #fff;
+      border-color: #16a34a;
+    }
+    .btn-success:hover { background: #15803d; }
+
+    /* Mode Banner */
+    .notice {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      background: var(--brand-soft);
+      border: 1px solid #fecdd3;
+      color: #881337;
+      padding: 12px 16px;
+      border-radius: 10px;
+      font-size: 13px;
+      margin-bottom: 20px;
+    }
+    .notice.live {
+      background: #f0fdf4;
+      border-color: #bbf7d0;
+      color: #14532d;
+    }
+
+    /* Language Tabs */
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(140px, 1fr));
+      gap: 10px;
+      margin-bottom: 20px;
+      overflow-x: auto;
+    }
+    @media (max-width: 700px) {
+      .tabs { grid-template-columns: repeat(2, 1fr); }
+    }
+    .tab {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #fafafa;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: 0.15s;
+      color: var(--text);
+    }
+    .tab:hover { border-color: #f9a8b8; }
+    .tab.active {
+      background: var(--brand);
+      color: #fff;
+      border-color: var(--brand);
+    }
+    .tab-count {
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(0, 0, 0, 0.08);
+    }
+    .tab.active .tab-count { background: rgba(255, 255, 255, 0.25); }
+
+    /* Toolbar */
+    .toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    .toolbar-left {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      flex-wrap: wrap;
+      flex: 1;
+    }
+    .toolbar input, .toolbar select {
+      padding: 9px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 13px;
+      background: #fff;
+    }
+    .toolbar input { min-width: 220px; flex: 1; max-width: 340px; }
+    .toolbar input:focus, .toolbar select:focus { outline: none; border-color: var(--brand); }
+    .stats { font-size: 12.5px; color: var(--muted); }
+
+    /* Cards Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(15, 23, 42, 0.07); }
+    .card-img {
+      width: 100%;
+      height: 175px;
+      object-fit: cover;
+      background: linear-gradient(135deg, #fff1f4 0%, #f8fafc 100%);
+      border-bottom: 1px solid var(--border);
+      display: block;
+    }
+    .card-placeholder {
+      height: 150px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #fff1f4 0%, #f8fafc 100%);
+      border-bottom: 1px solid var(--border);
+      color: var(--brand);
+      font-size: 12.5px;
+      font-weight: 500;
+      padding: 12px;
+      text-align: center;
+    }
+    .card-body { padding: 16px; }
+    .badges { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
+    .badge {
+      font-size: 10.5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+    .b-pub { background: var(--success-bg); color: var(--success); }
+    .b-draft { background: var(--warn-bg); color: var(--warn); }
+    .b-hidden { background: #f1f5f9; color: var(--muted); }
+    .b-dates { background: var(--brand-soft); color: var(--brand-dark); }
+    .b-tag { background: #eff6ff; color: #2563eb; }
+
+    .card-body h3 { margin: 0 0 6px; font-size: 16px; font-weight: 600; line-height: 1.3; }
+    .card-sub { margin: 0 0 10px; font-size: 13px; color: var(--brand); }
+    .meta { margin: 4px 0; font-size: 13px; color: #475569; }
+    .slug {
+      margin-top: 10px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11.5px;
+      color: #94a3b8;
+      word-break: break-all;
+    }
+
+    .card-actions {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-top: 1px solid var(--border);
+      background: #fafafa;
+    }
+    .card-actions button, .card-actions select {
+      border: none;
+      border-right: 1px solid var(--border);
+      background: transparent;
+      padding: 10px 6px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      font-family: inherit;
+      text-align: center;
+    }
+    .card-actions > :last-child { border-right: none; }
+    .card-actions button:hover, .card-actions select:hover { background: #f1f5f9; }
+    .act-edit { color: #2563eb; }
+    .act-preview { color: #16a34a; }
+    .act-copy { color: #7c3aed; }
+    .act-del { color: var(--danger); }
+
+    /* Live Site Feed Preview Split View */
+    .split-preview {
+      display: grid;
+      grid-template-columns: 360px 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+    @media (max-width: 860px) {
+      .split-preview { grid-template-columns: 1fr; }
+    }
+    .subpanel {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      background: #fff;
+    }
+    .subpanel h3 { margin: 0 0 8px; font-size: 15px; }
+    .date-btn {
+      width: 100%;
+      text-align: left;
+      padding: 10px 12px;
+      margin-bottom: 8px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #fafafa;
+      font-family: inherit;
+      font-size: 13px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      color: var(--text);
+    }
+    .date-btn.active {
+      border-color: var(--brand);
+      background: var(--brand-soft);
+      color: var(--brand-dark);
+      font-weight: 500;
+    }
+    .detail-quote {
+      border-left: 4px solid var(--brand);
+      background: var(--brand-soft);
+      padding: 12px 16px;
+      border-radius: 0 8px 8px 0;
+      font-style: italic;
+      font-size: 13.5px;
+      margin: 14px 0;
+    }
+    .detail-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      background: #fafafa;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      margin-top: 16px;
+      font-size: 13px;
+    }
+    .day-card {
+      border: 1px solid var(--border);
+      background: #fafafa;
+      border-radius: 8px;
+      padding: 12px;
+      margin-bottom: 8px;
+    }
+
+    /* Modals */
+    .modal-bg {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.55);
+      backdrop-filter: blur(2px);
+      z-index: 100;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-bg.open { display: flex; }
+    .modal {
+      background: #fff;
+      width: 100%;
+      max-width: 760px;
+      border-radius: 14px;
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(15, 23, 42, 0.25);
+    }
+    .modal.small { max-width: 540px; }
+    .modal-head {
+      padding: 18px 22px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .modal-head h3 { margin: 0; font-size: 18px; }
+    .modal-tabs {
+      display: flex;
+      gap: 6px;
+      padding: 0 22px;
+      border-bottom: 1px solid var(--border);
+      background: #fafafa;
+      overflow-x: auto;
+    }
+    .modal-tab {
+      border: none;
+      border-bottom: 2px solid transparent;
+      background: transparent;
+      padding: 11px 14px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--muted);
+      cursor: pointer;
+      font-family: inherit;
+      white-space: nowrap;
+    }
+    .modal-tab.active { color: var(--brand); border-bottom-color: var(--brand); }
+    .modal-body {
+      padding: 20px 22px;
+      overflow-y: auto;
+      flex: 1;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    @media (max-width: 640px) { .form-grid { grid-template-columns: 1fr; } }
+    .field { display: flex; flex-direction: column; gap: 5px; }
+    .field.full { grid-column: 1 / -1; }
+    .field label { font-size: 12.5px; font-weight: 500; color: #334155; }
+    .field input[type="text"],
+    .field input[type="password"],
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 9px 11px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 13.5px;
+    }
+    .field textarea { min-height: 82px; resize: vertical; }
+    .field input:focus, .field select:focus, .field textarea:focus {
+      outline: none;
+      border-color: var(--brand);
+    }
+    .hint { font-size: 11.5px; color: var(--muted); }
+    .check-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding-top: 22px;
+      font-size: 13px;
+    }
+    .img-prev {
+      width: 100%;
+      max-height: 120px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      margin-top: 6px;
+      display: none;
+    }
+    .modal-foot {
+      padding: 14px 22px;
+      border-top: 1px solid var(--border);
+      background: #fafafa;
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+    .hidden { display: none !important; }
+
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      background: #18181b;
+      color: #fff;
+      padding: 12px 18px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 500;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+      z-index: 200;
+      display: none;
+    }
+    .toast.show { display: block; }
+    .toast.ok { background: #15803d; }
+    .toast.err { background: #b91c1c; }
+
+    .endpoint-box {
+      margin-top: 22px;
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #fafafa;
+      font-size: 12.5px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .endpoint-box code {
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 3px 8px;
+      border-radius: 6px;
+      color: var(--text);
+      font-size: 12px;
+      word-break: break-all;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Top Connection Bar -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="status-pill">
+      <span id="connDot" class="dot"></span>
+      <span id="connText">Read-Only Preview Mode · Connect GitHub Token to Save Live</span>
+    </div>
+    <div class="topbar-actions">
+      <a class="topbar-link" href="https://alansmorais.github.io/danielatorp-cms-test/" target="_blank" rel="noopener">
+        Open Live Test Website ↗
+      </a>
+      <a class="topbar-link" href="https://raw.githubusercontent.com/alansmorais/danielatorp-cms-data/main/data/workshops.json" target="_blank" rel="noopener">
+        Live JSON Feed ↗
+      </a>
+      <button type="button" id="btnConnectGh" class="btn-gh" onclick="openGithubModal()">
+        Connect GitHub to Save
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="shell">
+  <div class="panel">
+    <div class="header">
+      <div>
+        <h1>Daniela Torp &amp; SHE Academy – Live Workshop CMS</h1>
+        <p>Zero Apps Script · Powered by GitHub (<code style="font-size:12px;">alansmorais/danielatorp-cms-data</code>) · Syncs automatically to NO, CZ, EN &amp; SHE websites.</p>
+      </div>
+      <div class="header-buttons">
+        <button type="button" id="btnTogglePreview" class="btn" onclick="toggleMainView()">View Live Site Feed</button>
+        <button type="button" class="btn" onclick="downloadJson()">Export JSON</button>
+        <button type="button" class="btn btn-primary" onclick="openWorkshopModal()">+ Add New Workshop</button>
+      </div>
+    </div>
+
+    <div id="modeNotice" class="notice">
+      <span><strong>Preview Mode:</strong> Showing live data from <code>data/workshops.json</code>. Connect a repo-scoped GitHub token once to publish edits &amp; image uploads live to all websites.</span>
+      <button type="button" class="btn btn-primary" style="padding:7px 12px;font-size:12px;" onclick="openGithubModal()">Connect GitHub</button>
+    </div>
+
+    <!-- Language Tabs -->
+    <div class="tabs">
+      <button type="button" class="tab active" data-lang="NO" onclick="switchTab('NO')">
+        🇳🇴 NO (.no) <span class="tab-count" id="count-NO">0</span>
+      </button>
+      <button type="button" class="tab" data-lang="CZ" onclick="switchTab('CZ')">
+        🇨🇿 CZ (.cz) <span class="tab-count" id="count-CZ">0</span>
+      </button>
+      <button type="button" class="tab" data-lang="EN" onclick="switchTab('EN')">
+        🇬🇧 EN (.com) <span class="tab-count" id="count-EN">0</span>
+      </button>
+      <button type="button" class="tab" data-lang="SHE" onclick="switchTab('SHE')">
+        👑 SHE Academy <span class="tab-count" id="count-SHE">0</span>
+      </button>
+    </div>
+
+    <!-- DASHBOARD CARDS VIEW -->
+    <div id="view-dashboard">
+      <div class="toolbar">
+        <div class="toolbar-left">
+          <input type="text" id="searchInput" placeholder="Search title, date, location, slug..." oninput="render()" />
+          <select id="statusFilter" onchange="render()">
+            <option value="all">All statuses</option>
+            <option value="published">Published only</option>
+            <option value="draft">Drafts only</option>
+            <option value="hidden">Hidden only</option>
+          </select>
+        </div>
+        <div class="stats" id="statsText">Loading workshops...</div>
+      </div>
+
+      <div id="card-grid" class="grid"></div>
+    </div>
+
+    <!-- LIVE SITE FEED PREVIEW -->
+    <div id="view-site-preview" class="hidden">
+      <div class="split-preview">
+        <div class="subpanel">
+          <h3>Homepage "Upcoming Dates" Box (<span id="previewLangBadge">NO</span>)</h3>
+          <p style="font-size:12.5px;color:var(--muted);margin-top:0;">
+            Published workshops with <strong>Show in Dates</strong> enabled appear here automatically. Click one to preview its detail page.
+          </p>
+          <div id="previewDatesList"></div>
+        </div>
+        <div class="subpanel" id="previewDetailPane"></div>
+      </div>
+    </div>
+
+    <div class="endpoint-box">
+      <div>
+        <strong>Public JSON Endpoint for all 4 websites:</strong>
+        <code>https://raw.githubusercontent.com/alansmorais/danielatorp-cms-data/main/data/workshops.json</code>
+      </div>
+      <span id="lastUpdatedText"></span>
+    </div>
+  </div>
+</div>
+
+<!-- ADD / EDIT WORKSHOP MODAL -->
+<div class="modal-bg" id="workshopModal">
+  <div class="modal">
+    <div class="modal-head">
+      <h3 id="modalTitle">Add Workshop</h3>
+      <button type="button" class="btn" style="padding:4px 10px;" onclick="closeWorkshopModal()">&times;</button>
+    </div>
+
+    <div class="modal-tabs">
+      <button type="button" class="modal-tab active" data-panel="panel-basics" onclick="switchModalTab('panel-basics')">1. Basics &amp; Media</button>
+      <button type="button" class="modal-tab" data-panel="panel-content" onclick="switchModalTab('panel-content')">2. Full Content</button>
+      <button type="button" class="modal-tab" data-panel="panel-practical" onclick="switchModalTab('panel-practical')">3. Practical &amp; Links</button>
+    </div>
+
+    <div class="modal-body">
+      <input type="hidden" id="editId" />
+
+      <!-- TAB 1 -->
+      <div id="panel-basics" class="tab-panel form-grid">
+        <div class="field full">
+          <label>Title / Workshop Name *</label>
+          <input type="text" id="wTitle" placeholder="e.g. Kunsten å tilfredsstille en mann" oninput="autoFillSlug()" />
+        </div>
+
+        <div class="field">
+          <label>URL Slug (auto-generated if blank)</label>
+          <input type="text" id="wSlug" placeholder="e.g. kunsten-a-tilfredsstille-en-mann" oninput="slugEditedManually = true" />
+          <span class="hint">Creates /workshops/&lt;slug&gt; automatically.</span>
+        </div>
+
+        <div class="field">
+          <label>Category / Tag Badge</label>
+          <input type="text" id="wTag" placeholder="e.g. Helgeworkshop · For par" />
+        </div>
+
+        <div class="field full">
+          <label>Subtitle</label>
+          <input type="text" id="wSubtitle" placeholder="Short headline displayed under the workshop title" />
+        </div>
+
+        <div class="field">
+          <label>Status</label>
+          <select id="wStatus">
+            <option value="published">Published (Live on website)</option>
+            <option value="draft">Draft (Hidden from website)</option>
+            <option value="hidden">Archived / Hidden</option>
+          </select>
+        </div>
+
+        <div class="check-row">
+          <input type="checkbox" id="wShowInDates" checked />
+          <label for="wShowInDates" style="cursor:pointer;">Show in Homepage "Upcoming Dates" box</label>
+        </div>
+
+        <div class="field">
+          <label>Date</label>
+          <input type="text" id="wDate" placeholder="e.g. 12.–13.06.2027" />
+        </div>
+
+        <div class="field">
+          <label>Price</label>
+          <input type="text" id="wPrice" placeholder="e.g. 3 400 NOK" />
+        </div>
+
+        <div class="field full">
+          <label>Location</label>
+          <input type="text" id="wLocation" placeholder="e.g. Prindsen Yoga &amp; Terapi, Storgata 36C, Oslo" />
+        </div>
+
+        <div class="field full">
+          <label>Short Description (Catalog Card)</label>
+          <textarea id="wShortDesc" placeholder="2–3 sentence summary displayed on the /workshops grid"></textarea>
+        </div>
+
+        <div class="field">
+          <label>Card Image (Upload to GitHub or paste URL)</label>
+          <input type="file" id="wImageFile" accept="image/*" onchange="previewLocalImg(this, 'wImagePreview')" />
+          <input type="text" id="wImageUrl" placeholder="https://..." oninput="previewUrlImg('wImageUrl', 'wImagePreview')" />
+          <img id="wImagePreview" class="img-prev" alt="Card preview" />
+        </div>
+
+        <div class="field">
+          <label>Hero Banner Image (Optional — defaults to Card Image)</label>
+          <input type="file" id="wHeroImageFile" accept="image/*" onchange="previewLocalImg(this, 'wHeroPreview')" />
+          <input type="text" id="wHeroImageUrl" placeholder="https://..." oninput="previewUrlImg('wHeroImageUrl', 'wHeroPreview')" />
+          <img id="wHeroPreview" class="img-prev" alt="Hero preview" />
+        </div>
+      </div>
+
+      <!-- TAB 2 -->
+      <div id="panel-content" class="tab-panel hidden form-grid">
+        <div class="field full">
+          <label>Full Description (separate paragraphs with a blank line)</label>
+          <textarea id="wFullDesc" style="min-height:130px;" placeholder="First paragraph...&#10;&#10;Second paragraph..."></textarea>
+        </div>
+
+        <div class="field full">
+          <label>Highlight Quote (Optional)</label>
+          <textarea id="wQuote" style="min-height:60px;" placeholder="Inspiring quote shown in the pink highlight box"></textarea>
+        </div>
+
+        <div class="field full">
+          <label>Bullets Section Heading (Optional)</label>
+          <input type="text" id="wBulletsTitle" placeholder="e.g. Hva du lærer på workshopen:" />
+        </div>
+
+        <div class="field full">
+          <label>What You Will Learn (one bullet per line)</label>
+          <textarea id="wBullets" placeholder="Breathwork techniques&#10;Clear boundary communication&#10;Embodied practices"></textarea>
+        </div>
+
+        <div class="field full">
+          <label>Who Is This For? / Target Audience (one per line)</label>
+          <textarea id="wTargetAudience" placeholder="Individuals and couples&#10;No prior experience required"></textarea>
+        </div>
+
+        <div class="field full">
+          <label>Multi-Day Program (Optional — format: Day Title | Description, one per line)</label>
+          <textarea id="wDaysProgram" placeholder="Day 1 – Safety &amp; Breath | Grounding and boundaries.&#10;Day 2 – Integration | Deepening connection."></textarea>
+        </div>
+      </div>
+
+      <!-- TAB 3 -->
+      <div id="panel-practical" class="tab-panel hidden form-grid">
+        <div class="field full">
+          <label>Time &amp; Schedule</label>
+          <input type="text" id="wTiming" placeholder="e.g. Lørdag 10:00–18:00 · Søndag 10:00–16:00" />
+        </div>
+
+        <div class="field full">
+          <label>Price &amp; Deposit Note</label>
+          <textarea id="wPriceNote" style="min-height:64px;" placeholder="e.g. 50% deposit via Vipps #970088 secures your spot."></textarea>
+        </div>
+
+        <div class="field full">
+          <label>Catering / Refreshments (Optional)</label>
+          <input type="text" id="wCatering" placeholder="e.g. Tea, coffee, fruit, and light snacks included." />
+        </div>
+
+        <div class="field full">
+          <label>What to Bring (one item per line)</label>
+          <textarea id="wWhatToBring" placeholder="Comfortable clothes&#10;Water bottle and notebook"></textarea>
+        </div>
+
+        <div class="field full">
+          <label>Hosts / Facilitators</label>
+          <textarea id="wHosts" style="min-height:64px;" placeholder="Daniela Torp – 20+ years guiding somatic intimacy..."></textarea>
+        </div>
+
+        <div class="field full">
+          <label>Testimonials (Optional — format: Quote | Author, one per line)</label>
+          <textarea id="wTestimonials" placeholder="Warm and deeply grounding experience. | Participant, Oslo"></textarea>
+        </div>
+
+        <div class="field">
+          <label>Custom / External Page URL (Optional)</label>
+          <input type="text" id="wPageUrl" placeholder="Leave blank for /workshops/<slug>" />
+        </div>
+
+        <div class="field">
+          <label>External Registration / Payment Link (Optional)</label>
+          <input type="text" id="wRegistrationUrl" placeholder="https://..." />
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-foot">
+      <button type="button" class="btn" onclick="closeWorkshopModal()">Cancel</button>
+      <button type="button" class="btn btn-primary" id="btnSaveWorkshop" onclick="saveWorkshop()">Save Workshop</button>
+    </div>
+  </div>
+</div>
+
+<!-- GITHUB CONNECTION MODAL -->
+<div class="modal-bg" id="githubModal">
+  <div class="modal small">
+    <div class="modal-head">
+      <h3>Connect GitHub for Live Publishing</h3>
+      <button type="button" class="btn" style="padding:4px 10px;" onclick="closeGithubModal()">&times;</button>
+    </div>
+    <div class="modal-body" style="display:flex;flex-direction:column;gap:14px;">
+      <p style="margin:0;font-size:13.5px;color:#475569;">
+        To save workshops and upload images directly to <strong>alansmorais/danielatorp-cms-data</strong> from your browser, paste a GitHub Fine-Grained Personal Access Token below. It is stored only in your browser's localStorage.
+      </p>
+      <div style="background:#fafafa;border:1px solid var(--border);border-radius:10px;padding:12px 14px;font-size:12.5px;color:#334155;">
+        <strong>30-second setup:</strong>
+        <ol style="margin:6px 0 0;padding-left:18px;line-height:1.6;">
+          <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener" style="color:var(--brand);font-weight:500;">GitHub → New Fine-Grained Token ↗</a></li>
+          <li>Under <em>Repository access</em>, select <strong>Only select repositories → alansmorais/danielatorp-cms-data</strong></li>
+          <li>Under <em>Repository permissions</em>, set <strong>Contents → Read and write</strong>, then generate &amp; paste below.</li>
+        </ol>
+      </div>
+      <div class="field">
+        <label>GitHub Fine-Grained Token</label>
+        <input type="password" id="ghTokenInput" placeholder="github_pat_..." autocomplete="off" />
+      </div>
+    </div>
+    <div class="modal-foot" style="justify-content:space-between;">
+      <button type="button" id="btnDisconnectGh" class="btn" style="color:var(--danger);" onclick="disconnectGithub()">Disconnect</button>
+      <div style="display:flex;gap:8px;">
+        <button type="button" class="btn" onclick="closeGithubModal()">Cancel</button>
+        <button type="button" class="btn btn-success" id="btnVerifyGh" onclick="connectGithub()">Connect &amp; Verify</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script>
+  const REPO_OWNER = 'alansmorais';
+  const REPO_NAME = 'danielatorp-cms-data';
+  const REPO_BRANCH = 'main';
+  const DATA_PATH = 'data/workshops.json';
+  const BRANDS = ['NO', 'CZ', 'EN', 'SHE'];
+  const TOKEN_KEY = 'danielatorp_cms_gh_pat';
+
+  let cmsData = {
+    version: 2,
+    updatedAt: '',
+    NO: [], CZ: [], EN: [], SHE: [],
+    workshops: { NO: [], CZ: [], EN: [], SHE: [] }
+  };
+  let fileSha = null;
+  let currentLang = 'NO';
+  let mainView = 'dashboard';
+  let selectedPreviewSlug = null;
+  let slugEditedManually = false;
+
+  function getToken() {
+    return (localStorage.getItem(TOKEN_KEY) || '').trim();
+  }
+
+  function showToast(msg, type = 'ok') {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.className = 'toast show ' + type;
+    clearTimeout(t._timer);
+    t._timer = setTimeout(() => { t.className = 'toast'; }, 3500);
+  }
+
+  function escapeHtml(str) {
+    return String(str || '')
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  function slugify(str) {
+    return String(str || '')
+      .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+      .replace(/æ/gi, 'ae').replace(/ø/gi, 'o').replace(/å/gi, 'a')
+      .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80);
+  }
+
+  function utf8ToBase64(str) {
+    const bytes = new TextEncoder().encode(str);
+    let binary = '';
+    bytes.forEach((b) => { binary += String.fromCharCode(b); });
+    return btoa(binary);
+  }
+
+  function base64ToUtf8(b64) {
+    const clean = String(b64 || '').replace(/\s/g, '');
+    const binary = atob(clean);
+    const bytes = Uint8Array.from(binary, (c) => c.charCodeAt(0));
+    return new TextDecoder().decode(bytes);
+  }
+
+  function updateConnectionUi() {
+    const connected = Boolean(getToken());
+    const dot = document.getElementById('connDot');
+    const txt = document.getElementById('connText');
+    const btn = document.getElementById('btnConnectGh');
+    const notice = document.getElementById('modeNotice');
+    const discBtn = document.getElementById('btnDisconnectGh');
+
+    dot.classList.toggle('connected', connected);
+    btn.classList.toggle('connected', connected);
+    discBtn.style.display = connected ? 'inline-block' : 'none';
+
+    if (connected) {
+      txt.textContent = `Connected to GitHub (${REPO_OWNER}/${REPO_NAME}) · Saves Publish Live`;
+      btn.textContent = 'GitHub Connected ✓';
+      notice.className = 'notice live';
+      notice.innerHTML = `<span><strong>Live Publishing Active:</strong> Every Save, Copy, Delete, or Image Upload commits straight to <code>${REPO_OWNER}/${REPO_NAME}</code> and updates all connected websites automatically.</span>`;
+    } else {
+      txt.textContent = 'Read-Only Preview Mode · Connect GitHub Token to Save Live';
+      btn.textContent = 'Connect GitHub to Save';
+      notice.className = 'notice';
+      notice.innerHTML = `<span><strong>Preview Mode:</strong> Loaded live data from <code>data/workshops.json</code>. You can test editing &amp; previewing right now, or connect a repo-scoped GitHub token to publish live.</span><button type="button" class="btn btn-primary" style="padding:7px 12px;font-size:12px;" onclick="openGithubModal()">Connect GitHub</button>`;
+    }
+  }
+
+  async function loadCmsData() {
+    const token = getToken();
+    try {
+      if (token) {
+        const res = await fetch(
+          `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/contents/${DATA_PATH}?ref=${REPO_BRANCH}&t=${Date.now()}`,
+          { headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json' } }
+        );
+        if (res.ok) {
+          const meta = await res.json();
+          fileSha = meta.sha;
+          cmsData = JSON.parse(base64ToUtf8(meta.content));
+          normalizeCmsData();
+          render();
+          return;
+        }
+      }
+    } catch (err) {
+      console.warn('GitHub API fetch fallback:', err);
+    }
+
+    // Public read (works on GitHub Pages & raw.githubusercontent.com)
+    const urls = [
+      `./data/workshops.json?t=${Date.now()}`,
+      `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/${REPO_BRANCH}/${DATA_PATH}?t=${Date.now()}`
+    ];
+    for (const url of urls) {
+      try {
+        const res = await fetch(url);
+        if (res.ok) {
+          cmsData = await res.json();
+          normalizeCmsData();
+          render();
+          return;
+        }
+      } catch {
+        // try next
+      }
+    }
+    normalizeCmsData();
+    render();
+  }
+
+  function normalizeCmsData() {
+    if (!cmsData || typeof cmsData !== 'object') cmsData = {};
+    if (!cmsData.workshops) cmsData.workshops = {};
+    BRANDS.forEach((b) => {
+      if (!Array.isArray(cmsData.workshops[b])) cmsData.workshops[b] = [];
+    });
+    rebuildDateArrays();
+  }
+
+  function buildDateLabel(w) {
+    const base = [w.date, w.title].filter(Boolean).join(' - ');
+    if (w.price && !base.includes(w.price)) return base ? `${base} (${w.price})` : w.price;
+    return base || w.title;
+  }
+
+  function rebuildDateArrays() {
+    cmsData.version = 2;
+    BRANDS.forEach((b) => {
+      cmsData[b] = (cmsData.workshops[b] || [])
+        .filter((w) => (w.status || 'published') === 'published' && w.showInDates !== false)
+        .map((w) => ({
+          text: buildDateLabel(w),
+          url: w.pageUrl || `/workshops/${w.slug}`,
+          slug: w.slug,
+          title: w.title,
+          date: w.date || '',
+          price: w.price || '',
+          location: w.location || '',
+          imageUrl: w.imageUrl || ''
+        }));
+    });
+  }
+
+  async function commitCmsData(commitMessage) {
+    cmsData.updatedAt = new Date().toISOString();
+    rebuildDateArrays();
+    const token = getToken();
+    if (!token) {
+      render();
+      showToast('Updated in Preview Mode (connect GitHub to publish live)', 'ok');
+      return true;
+    }
+
+    const endpoint = `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/contents/${DATA_PATH}`;
+    const headers = {
+      Authorization: `Bearer ${token}`,
+      Accept: 'application/vnd.github+json',
+      'Content-Type': 'application/json'
+    };
+
+    // Refresh SHA before writing to avoid conflicts
+    const headRes = await fetch(`${endpoint}?ref=${REPO_BRANCH}&t=${Date.now()}`, { headers });
+    if (headRes.ok) {
+      const headJson = await headRes.json();
+      fileSha = headJson.sha;
+    }
+
+    const body = {
+      message: commitMessage,
+      content: utf8ToBase64(JSON.stringify(cmsData, null, 2) + '\n'),
+      branch: REPO_BRANCH
+    };
+    if (fileSha) body.sha = fileSha;
+
+    const putRes = await fetch(endpoint, { method: 'PUT', headers, body: JSON.stringify(body) });
+    if (!putRes.ok) {
+      const errBody = await putRes.json().catch(() => ({}));
+      throw new Error(errBody.message || `GitHub HTTP ${putRes.status}`);
+    }
+    const saved = await putRes.json();
+    fileSha = saved.content?.sha || fileSha;
+    render();
+    showToast(`Published to GitHub ✓ (${(saved.commit?.sha || '').slice(0, 7)})`, 'ok');
+    return true;
+  }
+
+  async function uploadImageToGithub(file) {
+    const dataUrl = await new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onload = () => resolve(reader.result);
+      reader.onerror = reject;
+      reader.readAsDataURL(file);
+    });
+
+    const token = getToken();
+    if (!token) return dataUrl;
+
+    const safeName = `${Date.now()}-${file.name.replace(/[^a-zA-Z0-9._-]/g, '_')}`;
+    const uploadPath = `data/uploads/${safeName}`;
+    const base64Body = String(dataUrl).split(',')[1];
+
+    const res = await fetch(`https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/contents/${uploadPath}`, {
+      method: 'PUT',
+      headers: {
+        Authorization: `Bearer ${token}`,
+        Accept: 'application/vnd.github+json',
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({
+        message: `cms: upload image ${safeName}`,
+        content: base64Body,
+        branch: REPO_BRANCH
+      })
+    });
+    if (!res.ok) {
+      const err = await res.json().catch(() => ({}));
+      throw new Error(err.message || `Image upload failed (${res.status})`);
+    }
+    return `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/${REPO_BRANCH}/${uploadPath}`;
+  }
+
+  function switchTab(lang) {
+    currentLang = lang;
+    selectedPreviewSlug = null;
+    render();
+  }
+
+  function toggleMainView(forceView) {
+    mainView = forceView || (mainView === 'dashboard' ? 'site' : 'dashboard');
+    document.getElementById('view-dashboard').classList.toggle('hidden', mainView !== 'dashboard');
+    document.getElementById('view-site-preview').classList.toggle('hidden', mainView !== 'site');
+    document.getElementById('btnTogglePreview').textContent =
+      mainView === 'dashboard' ? 'View Live Site Feed' : 'Back to CMS Cards';
+    render();
+  }
+
+  function render() {
+    BRANDS.forEach((b) => {
+      const list = cmsData.workshops[b] || [];
+      document.getElementById('count-' + b).textContent = list.length;
+      const tab = document.querySelector(`.tab[data-lang="${b}"]`);
+      tab.classList.toggle('active', b === currentLang);
+    });
+
+    document.getElementById('lastUpdatedText').textContent = cmsData.updatedAt
+      ? `Last updated: ${new Date(cmsData.updatedAt).toLocaleString()}`
+      : '';
+
+    renderCards();
+    renderSitePreview();
+  }
+
+  function renderCards() {
+    const grid = document.getElementById('card-grid');
+    const q = (document.getElementById('searchInput').value || '').toLowerCase().trim();
+    const statusFilter = document.getElementById('statusFilter').value;
+    const brandList = cmsData.workshops[currentLang] || [];
+
+    const filtered = brandList.filter((w) => {
+      const st = (w.status || 'published').toLowerCase();
+      if (statusFilter !== 'all' && st !== statusFilter) return false;
+      if (q) {
+        const hay = [w.title, w.subtitle, w.date, w.location, w.slug, w.tag].join(' ').toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    const pubCount = brandList.filter((w) => (w.status || 'published') === 'published').length;
+    document.getElementById('statsText').textContent =
+      `${filtered.length} shown · ${pubCount} published in ${currentLang}`;
+
+    if (filtered.length === 0) {
+      grid.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:36px;color:var(--muted);border:1px dashed var(--border);border-radius:12px;">No workshops found in <strong>${currentLang}</strong>. Click <strong>+ Add New Workshop</strong> to create one.</div>`;
+      return;
+    }
+
+    const otherBrands = BRANDS.filter((b) => b !== currentLang);
+    grid.innerHTML = '';
+
+    filtered.forEach((w) => {
+      const st = (w.status || 'published').toLowerCase();
+      const badgeCls = st === 'published' ? 'b-pub' : (st === 'draft' ? 'b-draft' : 'b-hidden');
+      const imgBlock = w.imageUrl
+        ? `<img src="${escapeHtml(w.imageUrl)}" class="card-img" alt="${escapeHtml(w.title)}" />`
+        : `<div class="card-placeholder"><span>${escapeHtml(w.tag || 'Workshop')}</span><span style="color:var(--muted);font-weight:400;margin-top:4px;">${escapeHtml(w.date || '')}</span></div>`;
+
+      const card = document.createElement('article');
+      card.className = 'card';
+      card.innerHTML = `
+        <div>
+          ${imgBlock}
+          <div class="card-body">
+            <div class="badges">
+              <span class="badge ${badgeCls}">${escapeHtml(st)}</span>
+              ${w.showInDates !== false ? '<span class="badge b-dates">In Dates Box</span>' : ''}
+              ${w.tag ? `<span class="badge b-tag">${escapeHtml(w.tag)}</span>` : ''}
+            </div>
+            <h3>${escapeHtml(w.title || 'Untitled')}</h3>
+            ${w.subtitle ? `<p class="card-sub">${escapeHtml(w.subtitle)}</p>` : ''}
+            <p class="meta"><strong>📅 Date:</strong> ${escapeHtml(w.date || '-')}</p>
+            <p class="meta"><strong>📍 Location:</strong> ${escapeHtml(w.location || '-')}</p>
+            <p class="meta"><strong>💰 Price:</strong> ${escapeHtml(w.price || '-')}</p>
+            <div class="slug">/workshops/${escapeHtml(w.slug || '')}</div>
+          </div>
+        </div>
+        <div class="card-actions">
+          <button type="button" class="act-edit">Edit</button>
+          <button type="button" class="act-preview">Preview</button>
+          <select class="act-copy" aria-label="Copy to another language">
+            <option value="">Copy…</option>
+            ${otherBrands.map((b) => `<option value="${b}">→ ${b}</option>`).join('')}
+          </select>
+          <button type="button" class="act-del">Delete</button>
+        </div>
+      `;
+
+      card.querySelector('.act-edit').addEventListener('click', () => editWorkshop(w));
+      card.querySelector('.act-preview').addEventListener('click', () => {
+        selectedPreviewSlug = w.slug;
+        toggleMainView('site');
+      });
+      card.querySelector('.act-copy').addEventListener('change', (ev) => {
+        const target = ev.target.value;
+        ev.target.value = '';
+        if (target) duplicateWorkshop(w, target);
+      });
+      card.querySelector('.act-del').addEventListener('click', () => deleteWorkshop(w));
+
+      grid.appendChild(card);
+    });
+  }
+
+  function renderSitePreview() {
+    document.getElementById('previewLangBadge').textContent = currentLang;
+    const published = (cmsData.workshops[currentLang] || []).filter((w) => (w.status || 'published') === 'published');
+    const datesItems = published.filter((w) => w.showInDates !== false);
+
+    const datesEl = document.getElementById('previewDatesList');
+    if (datesItems.length === 0) {
+      datesEl.innerHTML = `<p style="font-size:13px;color:var(--muted);">No published upcoming dates for ${currentLang}.</p>`;
+    } else {
+      datesEl.innerHTML = datesItems.map((w) => {
+        const isActive = (selectedPreviewSlug || published[0]?.slug) === w.slug;
+        return `<button type="button" class="date-btn ${isActive ? 'active' : ''}" onclick="selectedPreviewSlug='${escapeHtml(w.slug)}'; renderSitePreview();">
+          <span>📅 ${escapeHtml(buildDateLabel(w))}</span><span>→</span>
+        </button>`;
+      }).join('');
+    }
+
+    const detailEl = document.getElementById('previewDetailPane');
+    const active =
+      published.find((w) => w.slug === selectedPreviewSlug) ||
+      (cmsData.workshops[currentLang] || []).find((w) => w.slug === selectedPreviewSlug) ||
+      published[0];
+
+    if (!active) {
+      detailEl.innerHTML = `<p style="font-size:13px;color:var(--muted);text-align:center;padding:30px;">Publish a workshop in ${currentLang} to preview its live detail page here.</p>`;
+      return;
+    }
+
+    detailEl.innerHTML = `
+      <div style="border-bottom:1px solid var(--border);padding-bottom:14px;margin-bottom:14px;">
+        <div style="font-size:11px;text-transform:uppercase;font-weight:600;color:var(--brand);margin-bottom:4px;">${escapeHtml(active.tag || 'Workshop')} · /workshops/${escapeHtml(active.slug)}</div>
+        <h2 style="margin:0 0 6px;font-size:22px;font-weight:600;">${escapeHtml(active.title)}</h2>
+        ${active.subtitle ? `<p style="margin:0 0 6px;font-size:14px;color:var(--muted);">${escapeHtml(active.subtitle)}</p>` : ''}
+        ${active.date ? `<div style="font-size:13px;font-weight:500;color:var(--brand);">📅 ${escapeHtml(active.date)}</div>` : ''}
+      </div>
+      ${(active.fullDescription || []).map((p) => `<p style="font-size:14px;color:#334155;margin:0 0 10px;">${escapeHtml(p)}</p>`).join('')}
+      ${active.quote ? `<div class="detail-quote">«${escapeHtml(active.quote)}»</div>` : ''}
+      ${(active.bullets || []).length ? `
+        <h4 style="margin:14px 0 6px;font-size:14px;">${escapeHtml(active.bulletsTitle || 'What you will learn:')}</h4>
+        <ul style="margin:0;padding-left:18px;font-size:13.5px;color:#475569;line-height:1.6;">
+          ${active.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('')}
+        </ul>
+      ` : ''}
+      ${(active.daysProgram || []).length ? `
+        <h4 style="margin:16px 0 8px;font-size:14px;">Program</h4>
+        ${active.daysProgram.map((d) => `<div class="day-card"><strong style="color:var(--brand);font-size:13px;">${escapeHtml(d.title)}</strong><div style="font-size:13px;color:#475569;margin-top:3px;">${escapeHtml(d.desc)}</div></div>`).join('')}
+      ` : ''}
+      <div class="detail-meta-grid">
+        <div><div style="font-size:11px;text-transform:uppercase;color:var(--muted);">Location</div><strong>${escapeHtml(active.location || '-')}</strong></div>
+        <div><div style="font-size:11px;text-transform:uppercase;color:var(--muted);">Time &amp; Schedule</div><strong>${escapeHtml(active.timing || '-')}</strong></div>
+        <div><div style="font-size:11px;text-transform:uppercase;color:var(--muted);">Price</div><strong style="color:var(--brand);">${escapeHtml(active.price || '-')}</strong></div>
+        <div><div style="font-size:11px;text-transform:uppercase;color:var(--muted);">Catering</div><strong>${escapeHtml(active.catering || '-')}</strong></div>
+      </div>
+      ${active.priceNote ? `<p style="font-size:12.5px;color:var(--muted);margin-top:10px;">${escapeHtml(active.priceNote)}</p>` : ''}
+      ${active.hosts ? `<p style="font-size:13px;color:#334155;margin-top:8px;"><strong>Hosts:</strong> ${escapeHtml(active.hosts)}</p>` : ''}
+    `;
+  }
+
+  function switchModalTab(panelId) {
+    document.querySelectorAll('.modal-tab').forEach((t) => {
+      t.classList.toggle('active', t.getAttribute('data-panel') === panelId);
+    });
+    document.querySelectorAll('.tab-panel').forEach((p) => {
+      p.classList.toggle('hidden', p.id !== panelId);
+    });
+  }
+
+  function autoFillSlug() {
+    if (!slugEditedManually && !document.getElementById('editId').value) {
+      document.getElementById('wSlug').value = slugify(document.getElementById('wTitle').value);
+    }
+  }
+
+  function previewLocalImg(fileInput, imgId) {
+    const img = document.getElementById(imgId);
+    if (fileInput.files && fileInput.files[0]) {
+      const reader = new FileReader();
+      reader.onload = () => { img.src = reader.result; img.style.display = 'block'; };
+      reader.readAsDataURL(fileInput.files[0]);
+    }
+  }
+
+  function previewUrlImg(inputId, imgId) {
+    const val = (document.getElementById(inputId).value || '').trim();
+    const img = document.getElementById(imgId);
+    if (val) { img.src = val; img.style.display = 'block'; }
+    else { img.style.display = 'none'; }
+  }
+
+  function openWorkshopModal() {
+    slugEditedManually = false;
+    switchModalTab('panel-basics');
+    document.getElementById('modalTitle').textContent = `Add Workshop (${currentLang})`;
+    document.getElementById('editId').value = '';
+    [
+      'wTitle', 'wSlug', 'wTag', 'wSubtitle', 'wDate', 'wPrice', 'wLocation',
+      'wShortDesc', 'wImageUrl', 'wHeroImageUrl', 'wFullDesc', 'wQuote',
+      'wBulletsTitle', 'wBullets', 'wTargetAudience', 'wDaysProgram',
+      'wTiming', 'wPriceNote', 'wCatering', 'wWhatToBring', 'wHosts',
+      'wTestimonials', 'wPageUrl', 'wRegistrationUrl'
+    ].forEach((id) => { document.getElementById(id).value = ''; });
+    document.getElementById('wStatus').value = 'published';
+    document.getElementById('wShowInDates').checked = true;
+    document.getElementById('wImageFile').value = '';
+    document.getElementById('wHeroImageFile').value = '';
+    document.getElementById('wImagePreview').style.display = 'none';
+    document.getElementById('wHeroPreview').style.display = 'none';
+    document.getElementById('workshopModal').classList.add('open');
+  }
+
+  function editWorkshop(w) {
+    slugEditedManually = true;
+    switchModalTab('panel-basics');
+    document.getElementById('modalTitle').textContent = `Edit Workshop (${currentLang})`;
+    document.getElementById('editId').value = w.id || w.slug;
+    document.getElementById('wTitle').value = w.title || '';
+    document.getElementById('wSlug').value = w.slug || '';
+    document.getElementById('wTag').value = w.tag || '';
+    document.getElementById('wSubtitle').value = w.subtitle || '';
+    document.getElementById('wStatus').value = w.status || 'published';
+    document.getElementById('wShowInDates').checked = w.showInDates !== false;
+    document.getElementById('wDate').value = w.date || '';
+    document.getElementById('wPrice').value = w.price || '';
+    document.getElementById('wLocation').value = w.location || '';
+    document.getElementById('wShortDesc').value = w.shortDescription || '';
+    document.getElementById('wImageUrl').value = w.imageUrl || '';
+    document.getElementById('wHeroImageUrl').value = w.heroImageUrl || '';
+    document.getElementById('wFullDesc').value = (w.fullDescription || []).join('\n\n');
+    document.getElementById('wQuote').value = w.quote || '';
+    document.getElementById('wBulletsTitle').value = w.bulletsTitle || '';
+    document.getElementById('wBullets').value = (w.bullets || []).join('\n');
+    document.getElementById('wTargetAudience').value = (w.targetAudience || []).join('\n');
+    document.getElementById('wDaysProgram').value = (w.daysProgram || []).map((d) => `${d.title} | ${d.desc}`).join('\n');
+    document.getElementById('wTiming').value = w.timing || '';
+    document.getElementById('wPriceNote').value = w.priceNote || '';
+    document.getElementById('wCatering').value = w.catering || '';
+    document.getElementById('wWhatToBring').value = (w.whatToBring || []).join('\n');
+    document.getElementById('wHosts').value = w.hosts || '';
+    document.getElementById('wTestimonials').value = (w.testimonials || []).map((t) => `${t.quote} | ${t.author}`).join('\n');
+    document.getElementById('wPageUrl').value = w.pageUrl || '';
+    document.getElementById('wRegistrationUrl').value = w.registrationUrl || '';
+    document.getElementById('wImageFile').value = '';
+    document.getElementById('wHeroImageFile').value = '';
+    previewUrlImg('wImageUrl', 'wImagePreview');
+    previewUrlImg('wHeroImageUrl', 'wHeroPreview');
+    document.getElementById('workshopModal').classList.add('open');
+  }
+
+  function closeWorkshopModal() {
+    document.getElementById('workshopModal').classList.remove('open');
+  }
+
+  function splitLines(v) {
+    return String(v || '').split(/\r?\n/).map((s) => s.trim()).filter(Boolean);
+  }
+
+  function parsePipe(v, k1, k2) {
+    return splitLines(v).map((line) => {
+      const parts = line.split('|');
+      return { [k1]: (parts[0] || '').trim(), [k2]: parts.slice(1).join('|').trim() };
+    }).filter((x) => x[k1] || x[k2]);
+  }
+
+  async function saveWorkshop() {
+    const title = document.getElementById('wTitle').value.trim();
+    if (!title) {
+      alert('Please enter a workshop title.');
+      return;
+    }
+
+    const btn = document.getElementById('btnSaveWorkshop');
+    btn.disabled = true;
+    btn.textContent = getToken() ? 'Publishing to GitHub...' : 'Saving...';
+
+    try {
+      let imageUrl = document.getElementById('wImageUrl').value.trim();
+      let heroImageUrl = document.getElementById('wHeroImageUrl').value.trim();
+
+      const cardFile = document.getElementById('wImageFile').files[0];
+      if (cardFile) imageUrl = await uploadImageToGithub(cardFile);
+
+      const heroFile = document.getElementById('wHeroImageFile').files[0];
+      if (heroFile) heroImageUrl = await uploadImageToGithub(heroFile);
+
+      const slug = document.getElementById('wSlug').value.trim() || slugify(title);
+      const editId = document.getElementById('editId').value;
+
+      const record = {
+        id: slug,
+        brand: currentLang,
+        status: document.getElementById('wStatus').value,
+        showInDates: document.getElementById('wShowInDates').checked,
+        slug,
+        title,
+        tag: document.getElementById('wTag').value.trim(),
+        subtitle: document.getElementById('wSubtitle').value.trim(),
+        date: document.getElementById('wDate').value.trim(),
+        timing: document.getElementById('wTiming').value.trim(),
+        location: document.getElementById('wLocation').value.trim(),
+        price: document.getElementById('wPrice').value.trim(),
+        priceNote: document.getElementById('wPriceNote').value.trim(),
+        shortDescription: document.getElementById('wShortDesc').value.trim(),
+        fullDescription: document.getElementById('wFullDesc').value.split(/\r?\n\s*\r?\n/).map((p) => p.trim()).filter(Boolean),
+        quote: document.getElementById('wQuote').value.trim(),
+        bulletsTitle: document.getElementById('wBulletsTitle').value.trim(),
+        bullets: splitLines(document.getElementById('wBullets').value),
+        targetAudience: splitLines(document.getElementById('wTargetAudience').value),
+        whatToBring: splitLines(document.getElementById('wWhatToBring').value),
+        catering: document.getElementById('wCatering').value.trim(),
+        hosts: document.getElementById('wHosts').value.trim(),
+        daysProgram: parsePipe(document.getElementById('wDaysProgram').value, 'title', 'desc'),
+        testimonials: parsePipe(document.getElementById('wTestimonials').value, 'quote', 'author'),
+        imageUrl,
+        heroImageUrl: heroImageUrl || imageUrl,
+        pageUrl: document.getElementById('wPageUrl').value.trim(),
+        registrationUrl: document.getElementById('wRegistrationUrl').value.trim(),
+        updatedAt: new Date().toISOString()
+      };
+
+      const list = cmsData.workshops[currentLang];
+      const idx = editId ? list.findIndex((w) => (w.id || w.slug) === editId) : -1;
+      if (idx >= 0) list[idx] = record;
+      else list.unshift(record);
+
+      selectedPreviewSlug = record.slug;
+      await commitCmsData(`cms(${currentLang}): ${idx >= 0 ? 'update' : 'add'} workshop "${title}"`);
+      closeWorkshopModal();
+    } catch (err) {
+      showToast('Save failed: ' + err.message, 'err');
+    } finally {
+      btn.disabled = false;
+      btn.textContent = 'Save Workshop';
+    }
+  }
+
+  async function duplicateWorkshop(src, targetBrand) {
+    if (!confirm(`Copy "${src.title}" as a Draft into ${targetBrand}?`)) return;
+    const copy = JSON.parse(JSON.stringify(src));
+    copy.brand = targetBrand;
+    copy.status = 'draft';
+    copy.slug = slugify(`${src.slug}-${targetBrand.toLowerCase()}`);
+    copy.id = copy.slug;
+    copy.updatedAt = new Date().toISOString();
+    cmsData.workshops[targetBrand].unshift(copy);
+    currentLang = targetBrand;
+    try {
+      await commitCmsData(`cms(${targetBrand}): duplicate "${src.title}" as draft`);
+    } catch (err) {
+      showToast('Copy failed: ' + err.message, 'err');
+    }
+  }
+
+  async function deleteWorkshop(w) {
+    if (!confirm(`Permanently delete "${w.title}" from ${currentLang}?`)) return;
+    cmsData.workshops[currentLang] = cmsData.workshops[currentLang].filter((item) => (item.id || item.slug) !== (w.id || w.slug));
+    try {
+      await commitCmsData(`cms(${currentLang}): delete workshop "${w.title}"`);
+    } catch (err) {
+      showToast('Delete failed: ' + err.message, 'err');
+    }
+  }
+
+  function downloadJson() {
+    rebuildDateArrays();
+    const blob = new Blob([JSON.stringify(cmsData, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'workshops.json';
+    a.click();
+    URL.revokeObjectURL(a.href);
+  }
+
+  function openGithubModal() {
+    document.getElementById('ghTokenInput').value = getToken();
+    document.getElementById('githubModal').classList.add('open');
+  }
+
+  function closeGithubModal() {
+    document.getElementById('githubModal').classList.remove('open');
+  }
+
+  async function connectGithub() {
+    const token = document.getElementById('ghTokenInput').value.trim();
+    if (!token) {
+      alert('Please paste a GitHub token.');
+      return;
+    }
+    const btn = document.getElementById('btnVerifyGh');
+    btn.disabled = true;
+    btn.textContent = 'Verifying...';
+    try {
+      const res = await fetch(`https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}`, {
+        headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json' }
+      });
+      if (!res.ok) throw new Error(`Invalid token or missing repo access (HTTP ${res.status})`);
+      const repo = await res.json();
+      if (repo.permissions && repo.permissions.push === false) {
+        throw new Error('Token does not have Contents: Read and Write permission on this repo.');
+      }
+      localStorage.setItem(TOKEN_KEY, token);
+      updateConnectionUi();
+      closeGithubModal();
+      await loadCmsData();
+      showToast('Connected to GitHub ✓ Ready to publish live!', 'ok');
+    } catch (err) {
+      showToast(err.message, 'err');
+    } finally {
+      btn.disabled = false;
+      btn.textContent = 'Connect & Verify';
+    }
+  }
+
+  function disconnectGithub() {
+    localStorage.removeItem(TOKEN_KEY);
+    updateConnectionUi();
+    closeGithubModal();
+    showToast('Disconnected GitHub token (back to Preview Mode)', 'ok');
+  }
+
+  updateConnectionUi();
+  loadCmsData();
+</script>
+</body>
+</html>
